@@ -5,8 +5,8 @@ AI tools, runs in one [Herdr](https://herdr.dev) workspace and builds a small, o
 autobattler. The same request also goes to a single AI in one prompt as a baseline, and both games are measured
 with the same simulator.
 
-> Status: **scaffolded**. The game, content, art, simulator and reviews have not been produced yet.
-> Sections marked _TBD_ are filled in after the team run.
+> Status: **shipped.** The team built **Bramble & Brass** in four review rounds. It passes 9 of 10 targets; T3 (the
+> smart bot wins 100%) was accepted by the boss. The baseline built **Lanternfen**. See [Baseline vs team](#baseline-vs-team).
 
 ## Why this scenario
 A game studio needs very different skills (rules and balance, code, art, QA), and its output can be **measured**.
@@ -79,20 +79,28 @@ game/          index.html, engine.js, ui.js, content.json, assets/
 sim/           bots, worker-thread runner, Playwright smoke test
 reviews/       round-N.md + data/
 baseline/      prompt.md (brief + one header line) and the single-AI output, saved as-is
-results/       comparison.md + screenshots
+results/       comparison.md, simulator reports for both games, smoke screenshots, probe script
+scripts/       team-up.sh (Herdr layout + agent start)
+out/release-notes.md
+video/         demo pipeline (pipeline/), shot lists per recording
 ```
 
 ## How to run
-_TBD after the team run._ Planned:
+Play (then open http://localhost:8080/?seed=1; any seed works):
 ```bash
-npx http-server game -p 8080
+npx http-server game -p 8080 -c-1
 ```
+Simulator and tests (install once):
 ```bash
 cd sim && npm install && npx playwright install chromium && cd ..
 ```
 ```bash
-node sim/run.js --game game --bot smart --seeds 1-1000 --attempts 5
+node sim/run.js --game game --bot all --seeds 1-1000 --out results/team
 ```
+```bash
+cd sim && SEED=1 npx playwright test smoke.spec.js && cd ..
+```
+More commands are in [sim/README.md](sim/README.md) and at the end of [reviews/round-4.md](reviews/round-4.md).
 
 ## Herdr setup
 All five agents run in one Herdr tab. [scripts/team-up.sh](scripts/team-up.sh) splits the tab into panes and
@@ -102,8 +110,28 @@ running in the background so several roles work in parallel, and it checks the t
 settles. Step-by-step instructions are in [docs/RUNBOOK.md](docs/RUNBOOK.md).
 
 ## Baseline vs team
-_TBD. See [results/comparison.md](results/comparison.md)._ It covers crashes, softlocks, win rate per bot,
-completability, dominant unit, acceptance criteria passed, and the team's extra time and token cost.
+Full table, method and limitations: [results/comparison.md](results/comparison.md). Seeds 1-1000:
+
+| | Team | Baseline (one prompt) |
+|---|---|---|
+| Crashes / softlocks / replay mismatches | 0 / 0 / 0 | 0 / 0 / 0 |
+| Targets met, each with its own bots | 9 of 10 (T3 accepted) | 10 of 10 |
+| **No-skill bot** (always the first legal action) | **0.0%** | **80.8%** |
+| Own bots: random / greedy / smart | 7.9 / 33.9 / 100% | 8.6 / 47.9 / 81.3% |
+| Independent review rounds | 4 | 0 |
+| Wall time | ~3 h | 55 min |
+| Claude output tokens | 250 k | 105 k |
+
+The single prompt was about 3x faster and cheaper, and it passed its own checks. Its game has no real skill curve,
+though: a bot that never thinks wins 81% of runs. The team's independent playtester caught the same kind of
+problem in round 1 (greedy 86.5%), and the send-back loop fixed it. The team's game rewards better play.
+
+**What went wrong in the team run** (kept honest on purpose):
+- The designer sat about 30 min at an approval prompt that the producer didn't notice.
+- Antigravity hit its weekly quota mid-revision. The designer and artist were restarted on Codex under the same
+  Herdr names. The designer picked up from its `in-progress` task file, because all state is in files.
+- T3 stayed failed after four rounds, so the boss accepted it as a known issue.
 
 ## Demo video
-_TBD (YouTube link)._
+_YouTube link: add after upload._ Vertical 75 s short built only from the real screen recordings with
+[video/pipeline/](video/pipeline/) (`node video/pipeline/build.mjs`).
