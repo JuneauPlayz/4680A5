@@ -1,0 +1,12 @@
+{
+  "source": "out/design/targets.md (same numbers as the brief)",
+  "T1": { "min": 5, "max": 15 },
+  "T2": { "min": 30, "max": 50 },
+  "T3": { "min": 60, "max": 85 },
+  "T4": { "minGap": 15 },
+  "T5": { "max": 0 },
+  "T6": { "min": 95, "attempts": 5 },
+  "T7": { "max": 35 },
+  "T8": { "max": 70 },
+  "T9": { "seeds": 100 }
+}

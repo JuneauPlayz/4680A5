@@ -1,0 +1,4 @@
+not ok 1 - economy: buy, sell refund, reroll, team limit
+not ok 2 - team order: duplicates take own slots, bought order kept, sell shifts forward
+# pass 12
+# fail 2

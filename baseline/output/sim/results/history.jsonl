@@ -1,0 +1,7 @@
+{"label":"00-initial","contentSha":"112e7a474f01","engineSha":"bb59726167ea","random":0,"greedy":100,"smart":100,"winnability":100,"maxEnemy":0,"maxUnit":68.2,"passed":5}
+{"label":"01-first-search","contentSha":"1c5ec3e06e3b","engineSha":"58bdcd398b2f","random":6.7,"greedy":52,"smart":68.8,"winnability":74.6,"maxEnemy":34.72222222222222,"maxUnit":63.22674418604651,"passed":7}
+{"label":"02-smart-bot-update","contentSha":"1c5ec3e06e3b","engineSha":"58bdcd398b2f","random":6.7,"greedy":52,"smart":66.4,"winnability":85.7,"maxEnemy":33.94607843137255,"maxUnit":59.63855421686747,"passed":6}
+{"label":"03-smart-bot-duplicates","contentSha":"ac17321f5acc","engineSha":"58bdcd398b2f","random":7.4,"greedy":47.1,"smart":92.4,"winnability":98.4,"maxEnemy":34.3801652892562,"maxUnit":72.2943722943723,"passed":7}
+{"label":"04-retuned","contentSha":"f237978411ca","engineSha":"4fbbc7de9065","random":8.6,"greedy":47.9,"smart":81.3,"winnability":95.2,"maxEnemy":29.37853107344633,"maxUnit":63.714637146371466,"passed":9}
+{"label":"05-final","contentSha":"eb6df6648296","engineSha":"97a313ddb498","random":8.6,"greedy":47.9,"smart":81.3,"winnability":95.2,"maxEnemy":29.37853107344633,"maxUnit":63.714637146371466,"passed":9}
+{"label":"00-initial-final-code","contentSha":"112e7a474f01","engineSha":"97a313ddb498","random":0,"greedy":100,"smart":100,"winnability":100,"maxEnemy":0,"maxUnit":77.7,"passed":4}

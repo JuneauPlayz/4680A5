@@ -1,0 +1,49 @@
+PASS  12 units  (12)
+PASS  2 tags  (2)
+PASS  6 enemies + 1 boss
+PASS  10 floors  (10)
+PASS  ids unique
+PASS  unit tags valid
+PASS  floor enemies exist
+PASS  floor 10 is the boss
+PASS  each enemy member id has one definition
+PASS  ability text states the ability value
+PASS  turn cap found in content  (if FAIL, confirm it in rules.md)
+PASS  contract functions
+PASS  no Math.random / Date / DOM in engine.js (grep)
+PASS  step does not mutate its input (20 states)  (20 states)
+PASS  state is plain JSON
+PASS  step throws on an illegal action
+PASS  data-testid shop-slot in index.html/ui.js (grep)
+PASS  data-testid team-slot in index.html/ui.js (grep)
+PASS  data-testid reroll in index.html/ui.js (grep)
+PASS  data-testid fight in index.html/ui.js (grep)
+PASS  data-testid new-run in index.html/ui.js (grep)
+PASS  data-testid gold in index.html/ui.js (grep)
+PASS  data-testid floor in index.html/ui.js (grep)
+PASS  data-testid result in index.html/ui.js (grep)
+PASS  svg unit-moss-shell
+PASS  svg unit-spore-puff
+PASS  svg unit-nettle-kin
+PASS  svg unit-sap-weaver
+PASS  svg unit-elder-bough
+PASS  svg unit-tin-beetle
+PASS  svg unit-spark-mite
+PASS  svg unit-rivet-lance
+PASS  svg unit-gear-herald
+PASS  svg unit-boiler-knight
+PASS  svg unit-flint-rover
+PASS  svg unit-lantern-wisp
+PASS  svg enemy-ash-beetles
+PASS  svg enemy-thorn-patrol
+PASS  svg enemy-cinder-crew
+PASS  svg enemy-mire-stalkers
+PASS  svg enemy-iron-phalanx
+PASS  svg enemy-bramble-conclave
+PASS  svg enemy-furnace-sovereign
+PASS  svg tag-bramble
+PASS  svg tag-brass
+PASS  svg gold
+PASS  svg heart
+PASS  svg logo
+Not automated: look at the icons, original names, targets.md thresholds.

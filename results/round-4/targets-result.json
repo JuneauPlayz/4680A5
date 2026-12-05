@@ -1,0 +1,85 @@
+{
+  "gameDir": "game",
+  "stub": false,
+  "seeds": "1-1000",
+  "fullRange": true,
+  "runtime": "1.0",
+  "command": "node sim/run.js --game game --bot all --seeds 1-1000 --out results/round-4",
+  "rows": [
+    {
+      "id": "T1",
+      "label": "random win rate",
+      "threshold": "5-15%",
+      "measured": "7.9%",
+      "result": "PASS"
+    },
+    {
+      "id": "T2",
+      "label": "greedy win rate",
+      "threshold": "30-50%",
+      "measured": "33.9%",
+      "result": "PASS"
+    },
+    {
+      "id": "T3",
+      "label": "smart win rate",
+      "threshold": "60-85%",
+      "measured": "100.0%",
+      "result": "FAIL"
+    },
+    {
+      "id": "T4",
+      "label": "tier gaps",
+      "threshold": ">= 15 points",
+      "measured": "greedy-random 26.0, smart-greedy 66.1",
+      "result": "PASS"
+    },
+    {
+      "id": "T5",
+      "label": "crashes / softlocks",
+      "threshold": "0 / 0",
+      "measured": "0 / 0 (3000 runs + 0 retries)",
+      "result": "PASS"
+    },
+    {
+      "id": "T6",
+      "label": "winnability (smart, 5 attempts)",
+      "threshold": ">= 95%",
+      "measured": "100.0%",
+      "result": "PASS"
+    },
+    {
+      "id": "T7",
+      "label": "max loss share of one enemy (greedy+smart)",
+      "threshold": "<= 35%",
+      "measured": "furnace-sovereign 34.2%",
+      "result": "PASS"
+    },
+    {
+      "id": "T8",
+      "label": "max unit share in smart winning teams",
+      "threshold": "<= 70%",
+      "measured": "boiler-knight 54.1%",
+      "result": "PASS"
+    },
+    {
+      "id": "T9",
+      "label": "determinism (replay of first 100 seeds per bot)",
+      "threshold": "0 mismatches",
+      "measured": "0 of 300",
+      "result": "PASS"
+    },
+    {
+      "id": "T10",
+      "label": "UI smoke test",
+      "threshold": "0 console errors",
+      "measured": "run `npm run smoke`",
+      "result": "SEPARATE"
+    }
+  ],
+  "lossShare": {
+    "iron-phalanx": 32.9803328290469,
+    "furnace-sovereign": 34.190620272314675,
+    "bramble-conclave": 32.829046898638424
+  }
+}

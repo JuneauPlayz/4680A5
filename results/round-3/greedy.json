@@ -1,0 +1,93 @@
+{
+  "bot": "greedy",
+  "seeds": "1-1000",
+  "attempts": 1,
+  "turnCap": 40,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 339,
+  "winRate": 33.9,
+  "losses": 661,
+  "crashes": 0,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [],
+  "battles": 11773,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "7": 218,
+    "9": 217,
+    "10": 565
+  },
+  "lossByEnemy": {
+    "iron-phalanx": 218,
+    "furnace-sovereign": 226,
+    "bramble-conclave": 217
+  },
+  "battlesLostByEnemy": {
+    "iron-phalanx": 1090,
+    "furnace-sovereign": 1130,
+    "bramble-conclave": 1085
+  },
+  "lossExampleSeeds": {
+    "iron-phalanx": [
+      1,
+      3,
+      12,
+      24,
+      28,
+      30,
+      36,
+      51,
+      55,
+      58
+    ],
+    "furnace-sovereign": [
+      4,
+      10,
+      11,
+      15,
+      18,
+      20,
+      23,
+      27,
+      39,
+      41
+    ],
+    "bramble-conclave": [
+      8,
+      31,
+      32,
+      34,
+      35,
+      37,
+      38,
+      43,
+      48,
+      49
+    ]
+  },
+  "unitShareInWins": {
+    "boiler-knight": 76.40117994100295,
+    "elder-bough": 53.68731563421829,
+    "spark-mite": 46.31268436578171,
+    "moss-shell": 42.182890855457224,
+    "rivet-lance": 38.64306784660767,
+    "tin-beetle": 33.333333333333336,
+    "nettle-kin": 28.908554572271388,
+    "gear-herald": 27.728613569321535,
+    "spore-puff": 12.094395280235988,
+    "flint-rover": 8.849557522123893,
+    "sap-weaver": 3.8348082595870205,
+    "lantern-wisp": 2.6548672566371683
+  },
+  "winnable": null,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

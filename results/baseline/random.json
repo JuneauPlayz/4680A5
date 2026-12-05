@@ -1,0 +1,135 @@
+{
+  "bot": "random",
+  "seeds": "1-1000",
+  "attempts": 1,
+  "turnCap": 30,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 91,
+  "winRate": 9.1,
+  "losses": 909,
+  "crashes": 0,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [],
+  "battles": 9041,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "1": 1,
+    "3": 60,
+    "5": 583,
+    "6": 1,
+    "7": 154,
+    "9": 56,
+    "10": 145
+  },
+  "lossByEnemy": {
+    "wardens": 583,
+    "leechcourt": 154,
+    "stalkers": 56,
+    "beaconboss": 54,
+    "choir": 60,
+    "lamps": 1,
+    "scuttlers": 1
+  },
+  "battlesLostByEnemy": {
+    "wardens": 2130,
+    "choir": 911,
+    "leechcourt": 379,
+    "lamps": 89,
+    "stalkers": 122,
+    "beaconboss": 118,
+    "scuttlers": 67
+  },
+  "lossExampleSeeds": {
+    "wardens": [
+      2,
+      3,
+      5,
+      9,
+      11,
+      13,
+      14,
+      16,
+      17,
+      18
+    ],
+    "leechcourt": [
+      4,
+      7,
+      8,
+      10,
+      26,
+      32,
+      49,
+      53,
+      57,
+      66
+    ],
+    "stalkers": [
+      6,
+      12,
+      45,
+      55,
+      62,
+      75,
+      78,
+      127,
+      132,
+      147
+    ],
+    "beaconboss": [
+      15,
+      22,
+      27,
+      65,
+      82,
+      90,
+      96,
+      98,
+      109,
+      123
+    ],
+    "choir": [
+      19,
+      33,
+      63,
+      69,
+      85,
+      95,
+      103,
+      120,
+      144,
+      160
+    ],
+    "lamps": [
+      400
+    ],
+    "scuttlers": [
+      424
+    ]
+  },
+  "unitShareInWins": {
+    "bellowstoad": 69.23076923076923,
+    "galeferret": 59.34065934065934,
+    "flaremoth": 47.252747252747255,
+    "elderstump": 45.05494505494506,
+    "bramblehog": 39.56043956043956,
+    "kilnshell": 39.56043956043956,
+    "wickling": 35.16483516483517,
+    "cindernewt": 35.16483516483517,
+    "sprigimp": 28.571428571428573,
+    "reedheron": 24.175824175824175,
+    "puffcap": 23.076923076923077,
+    "tinsentry": 19.78021978021978
+  },
+  "winnable": null,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

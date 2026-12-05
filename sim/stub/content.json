@@ -1,0 +1,20 @@
+{
+ "battle": {"turnCap": 30},
+ "economy": {"rerollCost": 1, "sellPenalty": 1, "minSellRefund": 0, "teamSize": 5},
+ "tags": [{"id":"stub_a","name":"A","thresholds":[2,4]},{"id":"stub_b","name":"B","thresholds":[2,4]}],
+ "units": [
+  {"id":"u1","name":"u1","tag":"stub_a","cost":1,"atk":2,"hp":5,"ability":null},{"id":"u2","name":"u2","tag":"stub_a","cost":2,"atk":3,"hp":8,"ability":null},
+  {"id":"u3","name":"u3","tag":"stub_a","cost":3,"atk":5,"hp":10,"ability":null},{"id":"u4","name":"u4","tag":"stub_a","cost":1,"atk":1,"hp":8,"ability":null},
+  {"id":"u5","name":"u5","tag":"stub_b","cost":1,"atk":2,"hp":6,"ability":null},{"id":"u6","name":"u6","tag":"stub_b","cost":2,"atk":4,"hp":6,"ability":null},
+  {"id":"u7","name":"u7","tag":"stub_b","cost":3,"atk":4,"hp":14,"ability":null},{"id":"u8","name":"u8","tag":"stub_b","cost":2,"atk":2,"hp":12,"ability":null},
+  {"id":"u9","name":"u9","tag":null,"cost":1,"atk":2,"hp":4,"ability":null},{"id":"u10","name":"u10","tag":null,"cost":2,"atk":3,"hp":9,"ability":null},
+  {"id":"u11","name":"u11","tag":null,"cost":3,"atk":6,"hp":9,"ability":null},{"id":"u12","name":"u12","tag":null,"cost":3,"atk":3,"hp":16,"ability":null}
+ ],
+ "enemies": [
+  {"id":"e1","name":"e1","boss":false,"atk":2,"hp":8},{"id":"e2","name":"e2","boss":false,"atk":3,"hp":16},
+  {"id":"e3","name":"e3","boss":false,"atk":4,"hp":28},{"id":"e4","name":"e4","boss":false,"atk":5,"hp":40},
+  {"id":"e5","name":"e5","boss":false,"atk":6,"hp":55},{"id":"e6","name":"e6","boss":false,"atk":7,"hp":70},
+  {"id":"boss","name":"boss","boss":true,"atk":9,"hp":110}
+ ],
+ "floors": ["e1","e1","e2","e2","e3","e3","e4","e5","e6","boss"]
+}

@@ -1,0 +1,6 @@
+random runs identical to round 3
+random summary identical
+greedy runs identical to round 3
+greedy summary identical
+smart runs identical to round 3
+smart summary identical

@@ -1,0 +1,268 @@
+{
+  "label": "03-smart-bot-duplicates",
+  "seeds": "1-1000",
+  "contentSha": "ac17321f5acc",
+  "engineSha": "58bdcd398b2f",
+  "seconds": 1.296,
+  "bots": {
+    "random": {
+      "runs": 1000,
+      "wins": 74,
+      "winRate": 7.4,
+      "avgActions": 46.025,
+      "battles": 9737,
+      "cappedBattles": 0,
+      "avgTurns": 5.190202321043443,
+      "lossFloors": {
+        "1": 3,
+        "2": 15,
+        "3": 25,
+        "5": 283,
+        "6": 12,
+        "7": 446,
+        "8": 1,
+        "9": 87,
+        "10": 54
+      }
+    },
+    "greedy": {
+      "runs": 1000,
+      "wins": 471,
+      "winRate": 47.1,
+      "avgActions": 24.87,
+      "battles": 11153,
+      "cappedBattles": 0,
+      "avgTurns": 5.246301443557787,
+      "lossFloors": {
+        "7": 173,
+        "9": 163,
+        "10": 193
+      }
+    },
+    "smart": {
+      "runs": 1000,
+      "wins": 924,
+      "winRate": 92.4,
+      "avgActions": 39.902,
+      "battles": 10182,
+      "cappedBattles": 0,
+      "avgTurns": 4.6191318012178355,
+      "lossFloors": {
+        "7": 29,
+        "9": 32,
+        "10": 15
+      }
+    }
+  },
+  "winnableByAttempt": [
+    924,
+    962,
+    972,
+    982,
+    984
+  ],
+  "unwonSeeds": [
+    21,
+    49,
+    224,
+    284,
+    309,
+    355,
+    407,
+    416,
+    453,
+    664,
+    714,
+    726,
+    860,
+    974,
+    984,
+    992
+  ],
+  "enemyShare": [
+    {
+      "id": "scuttlers",
+      "name": "Silt Scuttlers",
+      "runLosses": 0,
+      "runShare": 0,
+      "battleShare": 0
+    },
+    {
+      "id": "lamps",
+      "name": "Drowned Lamps",
+      "runLosses": 0,
+      "runShare": 0,
+      "battleShare": 0.18241517694272164
+    },
+    {
+      "id": "choir",
+      "name": "Thorn Choir",
+      "runLosses": 0,
+      "runShare": 0,
+      "battleShare": 0.07296607077708865
+    },
+    {
+      "id": "wardens",
+      "name": "Rust Wardens",
+      "runLosses": 0,
+      "runShare": 0,
+      "battleShare": 1.9700839109813937
+    },
+    {
+      "id": "leechcourt",
+      "name": "Leech Court",
+      "runLosses": 202,
+      "runShare": 33.388429752066116,
+      "battleShare": 44.035023713973004
+    },
+    {
+      "id": "stalkers",
+      "name": "Gloam Stalkers",
+      "runLosses": 195,
+      "runShare": 32.231404958677686,
+      "battleShare": 27.6541408245166
+    },
+    {
+      "id": "beaconboss",
+      "name": "The Hollow Beacon",
+      "runLosses": 208,
+      "runShare": 34.3801652892562,
+      "battleShare": 26.085370302809192
+    }
+  ],
+  "unitShare": [
+    {
+      "id": "wickling",
+      "name": "Wickling",
+      "tag": "ember",
+      "share": 50.54112554112554
+    },
+    {
+      "id": "cindernewt",
+      "name": "Cinder Newt",
+      "tag": "ember",
+      "share": 51.515151515151516
+    },
+    {
+      "id": "bellowstoad",
+      "name": "Bellows Toad",
+      "tag": "ember",
+      "share": 44.37229437229437
+    },
+    {
+      "id": "flaremoth",
+      "name": "Flare Moth",
+      "tag": "ember",
+      "share": 45.02164502164502
+    },
+    {
+      "id": "kilnshell",
+      "name": "Kiln Tortoise",
+      "tag": "ember",
+      "share": 17.532467532467532
+    },
+    {
+      "id": "sprigimp",
+      "name": "Sprig Imp",
+      "tag": "mire",
+      "share": 50
+    },
+    {
+      "id": "puffcap",
+      "name": "Puffcap",
+      "tag": "mire",
+      "share": 49.78354978354978
+    },
+    {
+      "id": "bramblehog",
+      "name": "Bramble Hog",
+      "tag": "mire",
+      "share": 42.74891774891775
+    },
+    {
+      "id": "reedheron",
+      "name": "Reed Heron",
+      "tag": "mire",
+      "share": 42.20779220779221
+    },
+    {
+      "id": "elderstump",
+      "name": "Elder Stump",
+      "tag": "mire",
+      "share": 17.316017316017316
+    },
+    {
+      "id": "tinsentry",
+      "name": "Tin Sentry",
+      "tag": null,
+      "share": 72.2943722943723
+    },
+    {
+      "id": "galeferret",
+      "name": "Gale Ferret",
+      "tag": null,
+      "share": 12.878787878787879
+    }
+  ],
+  "smartWinsByMainTag": {
+    "mire": 445,
+    "ember": 479
+  },
+  "crashes": [],
+  "targets": [
+    {
+      "id": "T1",
+      "target": "random win rate 5-15%",
+      "measured": "7.4%",
+      "pass": true
+    },
+    {
+      "id": "T2",
+      "target": "greedy win rate 30-50%",
+      "measured": "47.1%",
+      "pass": true
+    },
+    {
+      "id": "T3",
+      "target": "smart win rate 60-85%",
+      "measured": "92.4%",
+      "pass": false
+    },
+    {
+      "id": "T4",
+      "target": "each tier ≥ 15 points above",
+      "measured": "greedy-random 39.7, smart-greedy 45.3",
+      "pass": true
+    },
+    {
+      "id": "T5",
+      "target": "0 crashes, 0 non-terminating",
+      "measured": "0 crashes, 0 non-terminating (3160 runs incl. T6 retries)",
+      "pass": true
+    },
+    {
+      "id": "T6",
+      "target": "winnability ≥ 95%",
+      "measured": "98.4%",
+      "pass": true
+    },
+    {
+      "id": "T7",
+      "target": "max enemy share of lost runs ≤ 35%",
+      "measured": "The Hollow Beacon 34.4%",
+      "pass": true
+    },
+    {
+      "id": "T8",
+      "target": "max unit share of smart wins ≤ 70%",
+      "measured": "Tin Sentry 72.3%",
+      "pass": false
+    },
+    {
+      "id": "T9",
+      "target": "replay gives identical final state",
+      "measured": "3000/3000 replays, 150/150 cross-thread",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "consoleErrors": [],
+  "externalRequests": [],
+  "runs": [
+    {
+      "label": "seed 7, animated",
+      "result": "loss",
+      "fights": 7,
+      "bought": 11,
+      "floor": 5
+    },
+    {
+      "label": "seed 12, instant",
+      "result": "loss",
+      "fights": 10,
+      "bought": 13,
+      "floor": 7
+    }
+  ]
+}

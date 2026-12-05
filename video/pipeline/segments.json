@@ -1,0 +1,70 @@
+{
+  "sources": {
+    "r1": "~/Movies/2026-12-04 19-51-06.mov",
+    "r2": "~/Movies/2026-12-04 21-40-18.mov",
+    "r3": "~/Movies/2026-12-04 22-57-32.mov"
+  },
+  "crops": {
+    "full":     "1280:720:0:0",
+    "producer": "480:620:262:28",
+    "toprow":   "520:340:737:40",
+    "game":     "640:540:250:124"
+  },
+  "segments": [
+    { "card": "title", "dur": 3.5 },
+
+    { "src": "r1", "ss": 4, "dur": 4, "crop": "full",
+      "step": "THE TEAM", "title": "5 agents, 1 Herdr workspace",
+      "caption": "Producer, programmer, playtester: Claude Code<br>Designer, artist: Antigravity (later Codex)" },
+
+    { "src": "r1", "ss": 62, "dur": 5, "crop": "producer",
+      "step": "1 · PLAN", "title": "The producer asks me first",
+      "caption": "Flipped Interaction: 3 questions, each with a recommended default. I only talk to the producer." },
+
+    { "src": "r1", "ss": 540, "dur": 5, "speed": 8, "crop": "full",
+      "step": "2 · BUILD", "title": "Handoffs are task files",
+      "caption": "The producer dispatches with <b>herdr agent prompt</b>. Each agent reads its task file and writes only its own outputs." },
+
+    { "src": "r1", "ss": 3362, "dur": 5, "crop": "producer",
+      "step": "3 · REVIEW", "title": "Round 1: 5 of 10 targets FAIL",
+      "caption": "The playtester's simulator plays 1,000 seeds × 3 bots. Greedy wins 86.5%, smart 100%: too easy." },
+
+    { "src": "r1", "ss": 3620, "dur": 3, "crop": "full",
+      "step": "4 · SEND BACK", "title": "Findings go back to their owners",
+      "caption": "balance → designer · bugs → programmer · art → artist" },
+
+    { "src": "r2", "ss": 390, "dur": 3, "crop": "toprow",
+      "step": "SETBACK", "title": "Antigravity hits its weekly quota",
+      "caption": "…in the middle of the designer's fix." },
+
+    { "src": "r2", "ss": 840, "dur": 3, "crop": "toprow",
+      "step": "RECOVERY", "title": "Swap in Codex, same agent names",
+      "caption": "All state lives in files, so the new designer picked up its in-progress task." },
+
+    { "src": "r2", "ss": 2340, "dur": 6, "crop": "producer",
+      "step": "5 · RE-CHECK", "title": "Round 2, same seeds",
+      "caption": "Greedy 86.5% → 33.9% · tier gap 13.5 → 26.0 · top enemy 61.5% → 34.2%" },
+
+    { "src": "r2", "ss": 2900, "dur": 5, "speed": 8, "crop": "full",
+      "step": "4 REVIEW ROUNDS", "title": "Three AI tools fixing in parallel",
+      "caption": "Codex: designer, artist · Claude Code: programmer, playtester" },
+
+    { "src": "r2", "ss": 4300, "dur": 5, "speed": 4, "crop": "producer",
+      "step": "6 · SHIP", "title": "“Ship it.”",
+      "caption": "Final: 9 of 10 targets pass. T3 (smart bot wins 100%) accepted by the boss." },
+
+    { "src": "r3", "ss": 1, "dur": 3, "crop": "game",
+      "step": "THE GAME", "title": "Bramble &amp; Brass", "caption": "An original roguelike autobattler, seed 1" },
+    { "src": "r3", "ss": 14, "dur": 4, "speed": 2, "crop": "game",
+      "step": "THE GAME", "title": "Bramble &amp; Brass", "caption": "Buy units. All 24 SVGs drawn by the artist agent." },
+    { "src": "r3", "ss": 41, "dur": 3, "crop": "game",
+      "step": "THE GAME", "title": "Bramble &amp; Brass", "caption": "Faction bonuses from the designer's content.json" },
+    { "src": "r3", "ss": 55, "dur": 3, "crop": "game",
+      "step": "THE GAME", "title": "Bramble &amp; Brass", "caption": "Battles play out automatically" },
+    { "src": "r3", "ss": 199.5, "dur": 4, "crop": "game",
+      "step": "THE GAME", "title": "Bramble &amp; Brass", "caption": "Floor 10 boss, The Furnace Sovereign: defeat. Greedy play wins only 34% of runs." },
+
+    { "card": "compare", "dur": 7 },
+    { "card": "end", "dur": 3 }
+  ]
+}

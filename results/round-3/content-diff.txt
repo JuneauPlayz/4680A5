@@ -1,0 +1,34 @@
+economy.startLives: 3 -> 5
+economy.sellOnlyWhenFull: absent -> true
+units.boiler-knight.ability.value: 3 -> 2
+units.boiler-knight.ability.text: "Start of battle: gives all Brass allies +3 Shield." -> "Start of battle: gives all Brass allies +2 Shield."
+enemies.cinder-crew.team.cinder-wasp.id: "spark-gnat" -> "cinder-wasp"
+enemies.cinder-crew.team.cinder-wasp.name: "Spark Gnat" -> "Cinder Wasp"
+enemies.iron-phalanx.team.brass-bulwark.hp: 8 -> 11
+enemies.iron-phalanx.team.brass-bulwark.atk: 3 -> 4
+enemies.iron-phalanx.team.piston-guard.hp: 7 -> 10
+enemies.iron-phalanx.team.piston-guard.atk: 3 -> 4
+enemies.iron-phalanx.team.piston-striker.id: "piston-guard" -> "piston-striker"
+enemies.iron-phalanx.team.piston-striker.name: "Piston Guard" -> "Piston Striker"
+enemies.iron-phalanx.team.piston-striker.hp: 6 -> 10
+enemies.iron-phalanx.team.piston-striker.atk: 4 -> 5
+enemies.iron-phalanx.team.valve-watcher.hp: 5 -> 8
+enemies.iron-phalanx.team.valve-watcher.atk: 3 -> 4
+enemies.bramble-conclave.team.bark-sentinel.hp: 10 -> 12
+enemies.bramble-conclave.team.bark-sentinel.atk: 3 -> 4
+enemies.bramble-conclave.team.thorn-stalker.hp: 7 -> 9
+enemies.bramble-conclave.team.thorn-stalker.atk: 4 -> 5
+enemies.bramble-conclave.team.thorn-lurker.id: "thorn-stalker" -> "thorn-lurker"
+enemies.bramble-conclave.team.thorn-lurker.name: "Thorn Stalker" -> "Thorn Lurker"
+enemies.bramble-conclave.team.thorn-lurker.hp: 7 -> 9
+enemies.bramble-conclave.team.thorn-lurker.atk: 4 -> 5
+enemies.bramble-conclave.team.root-tender.hp: 6 -> 8
+enemies.bramble-conclave.team.root-tender.atk: 3 -> 4
+enemies.furnace-sovereign.team.slag-warden.hp: 9 -> 12
+enemies.furnace-sovereign.team.slag-warden.atk: 3 -> 4
+enemies.furnace-sovereign.team.cinder-ram.hp: 7 -> 11
+enemies.furnace-sovereign.team.cinder-ram.atk: 4 -> 5
+enemies.furnace-sovereign.team.ember-herald.hp: 6 -> 10
+enemies.furnace-sovereign.team.ember-herald.atk: 3 -> 4
+enemies.furnace-sovereign.team.sovereign-core.hp: 11 -> 14
+enemies.furnace-sovereign.team.sovereign-core.atk: 4 -> 5

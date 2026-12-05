@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanternfen</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="assets/icon.svg" alt=""><div><h1>Lanternfen</h1><p>Ten floors up the drowned lighthouse</p></div></div>
+    <dl class="stats">
+      <div><dt>Floor</dt><dd><span data-testid="floor" id="floor"></span><small id="floor-max"></small></dd></div>
+      <div><dt>Gold</dt><dd class="gold" data-testid="gold" id="gold"></dd></div>
+      <div><dt>Lanterns</dt><dd id="lives"></dd></div>
+      <div><dt>Seed</dt><dd id="seed"></dd></div>
+    </dl>
+    <button data-testid="new-run" id="new-run">New run</button>
+  </header>
+
+  <ol id="track" aria-label="Floors"></ol>
+
+  <section id="over" hidden></section>
+
+  <main>
+    <div class="column">
+      <section class="panel">
+        <h2>Shop <small>click to recruit · a duplicate levels up</small></h2>
+        <div class="cards" id="shop"></div>
+        <div class="actions">
+          <button data-testid="reroll" id="reroll"></button>
+          <button data-testid="fight" id="fight" class="primary">Fight</button>
+        </div>
+      </section>
+      <section class="panel">
+        <h2>Your party <small id="team-note"></small></h2>
+        <div class="cards" id="team"></div>
+        <div id="synergies"></div>
+      </section>
+      <section class="panel">
+        <h2>Next: <span id="foe-name"></span></h2>
+        <div class="cards" id="foes"></div>
+      </section>
+    </div>
+    <section class="panel battle">
+      <h2>Battle <small id="battle-title">no battle yet</small></h2>
+      <div class="playback">
+        <button id="speed">Speed 1×</button>
+        <button id="skip">Skip</button>
+        <button id="replay">Replay</button>
+      </div>
+      <div class="sides">
+        <div><h3>Party <small>front first</small></h3><ul id="side-a"></ul></div>
+        <div><h3>Foes <small>front first</small></h3><ul id="side-e"></ul></div>
+      </div>
+      <ol id="log" aria-live="polite"></ol>
+    </section>
+  </main>
+  <script type="module" src="ui.js"></script>
+</body>
+</html>

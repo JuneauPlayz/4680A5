@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cinder Crew">
+  <title>Cinder Crew</title>
+  <g stroke="#0E1014" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- buzzing spark gnats flanking -->
+    <polygon points="8,18 19,14 15,24" fill="#D94E34" stroke-width="2"/>
+    <circle cx="15" cy="23" r="4.5" fill="#181A1F"/>
+    <circle cx="14" cy="22" r="1.5" fill="#F2C96B" stroke="none"/>
+    <polygon points="56,18 45,14 49,24" fill="#D94E34" stroke-width="2"/>
+    <circle cx="49" cy="23" r="4.5" fill="#181A1F"/>
+    <circle cx="50" cy="22" r="1.5" fill="#F2C96B" stroke="none"/>
+    <!-- charred cinder shell center -->
+    <polygon points="32,19 48,29 45,51 32,57 19,51 16,29" fill="#181A1F" stroke="#7D8A99" stroke-width="2"/>
+    <polygon points="32,23 44,31 41,49 32,53 23,49 20,31" fill="#7D8A99"/>
+    <!-- glowing ember fissure -->
+    <polygon points="32,26 36,36 32,49 28,36" fill="#D94E34" stroke-width="2"/>
+    <circle cx="26" cy="36" r="2" fill="#D94E34" stroke="none"/>
+    <circle cx="38" cy="36" r="2" fill="#D94E34" stroke="none"/>
+  </g>
+</svg>

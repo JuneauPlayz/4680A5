@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nettle Kin">
+  <title>Nettle Kin</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- radial curved thorns -->
+    <path d="M32 18 L28 7 L36 16 Z" fill="#8BD468"/>
+    <path d="M44 22 L56 14 L47 29 Z" fill="#8BD468"/>
+    <path d="M48 35 L58 41 L45 43 Z" fill="#8BD468"/>
+    <path d="M38 47 L42 57 L31 48 Z" fill="#7A5236"/>
+    <path d="M24 47 L18 57 L20 44 Z" fill="#7A5236"/>
+    <path d="M16 36 L6 39 L17 29 Z" fill="#8BD468"/>
+    <path d="M19 22 L10 13 L25 18 Z" fill="#8BD468"/>
+    <!-- briar pod body -->
+    <circle cx="32" cy="33" r="16" fill="#3E8C4B"/>
+    <!-- organic inner cheek/leaf marks -->
+    <path d="M22 39 Q32 44 42 39" fill="none" stroke="#8BD468" stroke-width="2"/>
+    <!-- fierce eyes -->
+    <path d="M23 29 L29 32 L24 34 Z" fill="#F2C96B" stroke-width="1.5"/>
+    <path d="M41 29 L35 32 L40 34 Z" fill="#F2C96B" stroke-width="1.5"/>
+  </g>
+</svg>

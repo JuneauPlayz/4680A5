@@ -1,0 +1,22 @@
+
+Running 13 tests using 1 worker
+
+  ✓   1 [chromium] › ui.spec.js:23:3 › UI parity with the engine: greedy seed 1 (4.7s)
+  ✓   2 [chromium] › ui.spec.js:23:3 › UI parity with the engine: greedy seed 12 (4.6s)
+  ✓   3 [chromium] › ui.spec.js:23:3 › UI parity with the engine: greedy seed 3 (4.6s)
+  ✓   4 [chromium] › ui.spec.js:23:3 › UI parity with the engine: smart seed 412 (5.0s)
+  ✓   5 [chromium] › ui.spec.js:23:3 › UI parity with the engine: random seed 2 (6.4s)
+  ✓   6 [chromium] › ui.spec.js:45:1 › playback, replay, skip, new run, bad seed (1.4s)
+  ✓   7 [chromium] › ui.spec.js:74:1 › R1-F6 and R1-F7: only style.md colours; logo, coin and heart shown (82ms)
+  ✓   8 [chromium] › ui.spec.js:89:1 › R1-F8 and sell lock: synergy values, active tier, tag icon size, locked sell explains itself (475ms)
+greedy seed 1: loss; 33 log lines; at click: result elements 0, lines 1, lives 0; result after 3918 ms
+  ✓   9 [chromium] › ui.spec.js:132:3 › R1-F9: result waits for playback (greedy seed 1) (4.5s)
+greedy seed 12: loss; 40 log lines; at click: result elements 0, lines 1, lives 0; result after 3917 ms
+  ✓  10 [chromium] › ui.spec.js:132:3 › R1-F9: result waits for playback (greedy seed 12) (4.5s)
+greedy seed 4: loss; 42 log lines; at click: result elements 0, lines 1, lives 0; result after 3916 ms
+  ✓  11 [chromium] › ui.spec.js:132:3 › R1-F9: result waits for playback (greedy seed 4) (4.6s)
+random seed 1: win; 34 log lines; at click: result elements 0, lines 1, lives 3; result after 3411 ms
+  ✓  12 [chromium] › ui.spec.js:132:3 › R1-F9: result waits for playback (random seed 1) (6.3s)
+  ✓  13 [chromium] › ui.spec.js:154:1 › icon sheet at 64 px and 32 px (141ms)
+
+  13 passed (48.2s)

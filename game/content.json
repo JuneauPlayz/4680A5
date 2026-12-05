@@ -1,0 +1,436 @@
+{
+  "meta": {
+    "name": "Bramble & Brass",
+    "version": 1
+  },
+  "economy": {
+    "startLives": 5,
+    "startGold": 6,
+    "incomePerFloor": 5,
+    "lossIncome": 4,
+    "rerollCost": 1,
+    "sellPenalty": 1,
+    "minSellRefund": 1,
+    "sellOnlyWhenFull": true,
+    "teamSize": 5,
+    "shopSlots": 4
+  },
+  "battle": {
+    "turnCap": 40
+  },
+  "tags": [
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "thresholds": [2, 4],
+      "effect": "Start of battle: Bramble allies gain bonus max HP (and heal it) and Thorns; at 4 Bramble, they also gain bonus ATK.",
+      "bonuses": [
+        { "threshold": 2, "maxHp": 2, "thorns": 1, "atk": 0 },
+        { "threshold": 4, "maxHp": 4, "thorns": 1, "atk": 1 }
+      ]
+    },
+    {
+      "id": "brass",
+      "name": "Brass",
+      "thresholds": [2, 4],
+      "effect": "Start of battle: Brass allies gain bonus ATK and Shield; at 4 Brass, defeating an enemy grants Overclock (+1 ATK to the surviving Brass unit or the next living ally behind it).",
+      "bonuses": [
+        { "threshold": 2, "atk": 1, "shield": 2, "overclockAtk": 0 },
+        { "threshold": 4, "atk": 2, "shield": 3, "overclockAtk": 1 }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "moss-shell",
+      "name": "Moss Shell",
+      "tag": "bramble",
+      "cost": 2,
+      "hp": 7,
+      "atk": 2,
+      "ability": {
+        "trigger": "onSurviveClash",
+        "effect": "healSelf",
+        "value": 1,
+        "text": "After surviving a clash, heals 1 HP (up to battle max HP)."
+      }
+    },
+    {
+      "id": "spore-puff",
+      "name": "Spore Puff",
+      "tag": "bramble",
+      "cost": 2,
+      "hp": 4,
+      "atk": 2,
+      "ability": {
+        "trigger": "onDefeat",
+        "effect": "damageFrontEnemy",
+        "value": 3,
+        "text": "When defeated, deals 3 damage to the frontmost living enemy."
+      }
+    },
+    {
+      "id": "nettle-kin",
+      "name": "Nettle Kin",
+      "tag": "bramble",
+      "cost": 3,
+      "hp": 6,
+      "atk": 3,
+      "ability": {
+        "trigger": "passive",
+        "effect": "thorns",
+        "value": 2,
+        "text": "Has 2 Thorns: deals 2 damage to enemies that attack it in a clash."
+      }
+    },
+    {
+      "id": "sap-weaver",
+      "name": "Sap Weaver",
+      "tag": "bramble",
+      "cost": 3,
+      "hp": 5,
+      "atk": 2,
+      "ability": {
+        "trigger": "endOfTurn",
+        "effect": "buffFrontAllyHp",
+        "value": 2,
+        "text": "End of turn (while behind a living ally): gives the frontmost living ally +2 max HP and +2 HP."
+      }
+    },
+    {
+      "id": "elder-bough",
+      "name": "Elder Bough",
+      "tag": "bramble",
+      "cost": 4,
+      "hp": 10,
+      "atk": 4,
+      "ability": {
+        "trigger": "startOfBattle",
+        "effect": "buffAllTagHp",
+        "value": 2,
+        "text": "Start of battle: gives all Bramble allies +2 max HP and +2 HP."
+      }
+    },
+    {
+      "id": "tin-beetle",
+      "name": "Tin Beetle",
+      "tag": "brass",
+      "cost": 2,
+      "hp": 4,
+      "atk": 3,
+      "ability": {
+        "trigger": "startOfBattle",
+        "effect": "gainShield",
+        "value": 3,
+        "text": "Start of battle: gains 3 Shield."
+      }
+    },
+    {
+      "id": "spark-mite",
+      "name": "Spark Mite",
+      "tag": "brass",
+      "cost": 2,
+      "hp": 3,
+      "atk": 4,
+      "ability": {
+        "trigger": "onDefeat",
+        "effect": "buffNextAllyAtk",
+        "value": 2,
+        "text": "When defeated, gives the next living ally behind it +2 ATK."
+      }
+    },
+    {
+      "id": "rivet-lance",
+      "name": "Rivet Lance",
+      "tag": "brass",
+      "cost": 3,
+      "hp": 6,
+      "atk": 4,
+      "ability": {
+        "trigger": "firstAttack",
+        "effect": "bonusDamage",
+        "value": 3,
+        "text": "Deals +3 bonus damage on its first clash attack in battle."
+      }
+    },
+    {
+      "id": "gear-herald",
+      "name": "Gear Herald",
+      "tag": "brass",
+      "cost": 3,
+      "hp": 5,
+      "atk": 3,
+      "ability": {
+        "trigger": "endOfTurn",
+        "effect": "buffFrontAllyAtk",
+        "value": 1,
+        "text": "End of turn (while behind a living ally): gives the frontmost living ally +1 ATK."
+      }
+    },
+    {
+      "id": "boiler-knight",
+      "name": "Boiler Knight",
+      "tag": "brass",
+      "cost": 4,
+      "hp": 9,
+      "atk": 5,
+      "ability": {
+        "trigger": "startOfBattle",
+        "effect": "buffAllTagShield",
+        "value": 2,
+        "text": "Start of battle: gives all Brass allies +2 Shield."
+      }
+    },
+    {
+      "id": "flint-rover",
+      "name": "Flint Rover",
+      "tag": null,
+      "cost": 2,
+      "hp": 5,
+      "atk": 3,
+      "ability": null
+    },
+    {
+      "id": "lantern-wisp",
+      "name": "Lantern Wisp",
+      "tag": null,
+      "cost": 3,
+      "hp": 6,
+      "atk": 2,
+      "ability": {
+        "trigger": "onSurviveClash",
+        "effect": "buffSelfAtk",
+        "value": 1,
+        "text": "After surviving a clash, gains +1 ATK."
+      }
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ash-beetles",
+      "name": "Ash Beetles",
+      "boss": false,
+      "team": [
+        { "id": "ash-grub", "name": "Ash Grub", "hp": 3, "atk": 2, "ability": null },
+        { "id": "ash-grub", "name": "Ash Grub", "hp": 3, "atk": 2, "ability": null }
+      ]
+    },
+    {
+      "id": "thorn-patrol",
+      "name": "Thorn Patrol",
+      "boss": false,
+      "team": [
+        {
+          "id": "briar-hound",
+          "name": "Briar Hound",
+          "hp": 5,
+          "atk": 2,
+          "ability": {
+            "trigger": "passive",
+            "effect": "thorns",
+            "value": 1,
+            "text": "Has 1 Thorns."
+          }
+        },
+        { "id": "briar-mote", "name": "Briar Mote", "hp": 5, "atk": 3, "ability": null }
+      ]
+    },
+    {
+      "id": "cinder-crew",
+      "name": "Cinder Crew",
+      "boss": false,
+      "team": [
+        {
+          "id": "cinder-shell",
+          "name": "Cinder Shell",
+          "hp": 6,
+          "atk": 2,
+          "ability": {
+            "trigger": "startOfBattle",
+            "effect": "gainShield",
+            "value": 2,
+            "text": "Start of battle: gains 2 Shield."
+          }
+        },
+        { "id": "spark-gnat", "name": "Spark Gnat", "hp": 4, "atk": 3, "ability": null },
+        { "id": "cinder-wasp", "name": "Cinder Wasp", "hp": 5, "atk": 3, "ability": null }
+      ]
+    },
+    {
+      "id": "mire-stalkers",
+      "name": "Mire Stalkers",
+      "boss": false,
+      "team": [
+        {
+          "id": "mire-toad",
+          "name": "Mire Toad",
+          "hp": 8,
+          "atk": 3,
+          "ability": {
+            "trigger": "onSurviveClash",
+            "effect": "healSelf",
+            "value": 1,
+            "text": "After surviving a clash, heals 1 HP."
+          }
+        },
+        {
+          "id": "spore-leech",
+          "name": "Spore Leech",
+          "hp": 6,
+          "atk": 3,
+          "ability": {
+            "trigger": "onDefeat",
+            "effect": "damageFrontEnemy",
+            "value": 2,
+            "text": "When defeated, deals 2 damage to the frontmost living opponent."
+          }
+        },
+        { "id": "bog-dart", "name": "Bog Dart", "hp": 5, "atk": 3, "ability": null }
+      ]
+    },
+    {
+      "id": "iron-phalanx",
+      "name": "Iron Phalanx",
+      "boss": false,
+      "team": [
+        {
+          "id": "brass-bulwark",
+          "name": "Brass Bulwark",
+          "hp": 11,
+          "atk": 4,
+          "ability": {
+            "trigger": "startOfBattle",
+            "effect": "gainShield",
+            "value": 3,
+            "text": "Start of battle: gains 3 Shield."
+          }
+        },
+        { "id": "piston-guard", "name": "Piston Guard", "hp": 10, "atk": 4, "ability": null },
+        { "id": "piston-striker", "name": "Piston Striker", "hp": 10, "atk": 5, "ability": null },
+        {
+          "id": "valve-watcher",
+          "name": "Valve Watcher",
+          "hp": 8,
+          "atk": 4,
+          "ability": {
+            "trigger": "endOfTurn",
+            "effect": "buffFrontAllyAtk",
+            "value": 1,
+            "text": "End of turn (while behind a living ally): gives its frontmost living ally +1 ATK."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bramble-conclave",
+      "name": "Bramble Conclave",
+      "boss": false,
+      "team": [
+        {
+          "id": "bark-sentinel",
+          "name": "Bark Sentinel",
+          "hp": 12,
+          "atk": 4,
+          "ability": {
+            "trigger": "passive",
+            "effect": "thorns",
+            "value": 2,
+            "text": "Has 2 Thorns."
+          }
+        },
+        {
+          "id": "thorn-stalker",
+          "name": "Thorn Stalker",
+          "hp": 9,
+          "atk": 5,
+          "ability": {
+            "trigger": "firstAttack",
+            "effect": "bonusDamage",
+            "value": 2,
+            "text": "Deals +2 bonus damage on its first clash attack."
+          }
+        },
+        { "id": "thorn-lurker", "name": "Thorn Lurker", "hp": 9, "atk": 5, "ability": null },
+        {
+          "id": "root-tender",
+          "name": "Root Tender",
+          "hp": 8,
+          "atk": 4,
+          "ability": {
+            "trigger": "endOfTurn",
+            "effect": "buffFrontAllyHp",
+            "value": 2,
+            "text": "End of turn (while behind a living ally): gives its frontmost living ally +2 max HP and +2 HP."
+          }
+        }
+      ]
+    },
+    {
+      "id": "furnace-sovereign",
+      "name": "The Furnace Sovereign",
+      "boss": true,
+      "team": [
+        {
+          "id": "slag-warden",
+          "name": "Slag Warden",
+          "hp": 12,
+          "atk": 4,
+          "ability": {
+            "trigger": "startOfBattle",
+            "effect": "gainShield",
+            "value": 3,
+            "text": "Start of battle: gains 3 Shield."
+          }
+        },
+        {
+          "id": "cinder-ram",
+          "name": "Cinder Ram",
+          "hp": 11,
+          "atk": 5,
+          "ability": {
+            "trigger": "onDefeat",
+            "effect": "buffNextAllyAtk",
+            "value": 2,
+            "text": "When defeated, gives the next living ally behind it +2 ATK."
+          }
+        },
+        {
+          "id": "ember-herald",
+          "name": "Ember Herald",
+          "hp": 10,
+          "atk": 4,
+          "ability": {
+            "trigger": "endOfTurn",
+            "effect": "buffFrontAllyAtk",
+            "value": 1,
+            "text": "End of turn (while behind a living ally): gives its frontmost living ally +1 ATK."
+          }
+        },
+        {
+          "id": "sovereign-core",
+          "name": "Furnace Sovereign",
+          "hp": 14,
+          "atk": 5,
+          "ability": {
+            "trigger": "startOfBattle",
+            "effect": "buffAllAlliesShield",
+            "value": 2,
+            "text": "Start of battle: gives all living allies +2 Shield."
+          }
+        }
+      ]
+    }
+  ],
+  "floors": [
+    "ash-beetles",
+    "thorn-patrol",
+    "cinder-crew",
+    "cinder-crew",
+    "mire-stalkers",
+    "mire-stalkers",
+    "iron-phalanx",
+    "iron-phalanx",
+    "bramble-conclave",
+    "furnace-sovereign"
+  ]
+}

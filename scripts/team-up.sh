@@ -2,7 +2,7 @@
 # Starts the agent team inside the current Herdr tab:
 #
 #   +-------------------+-----------+-----------+
-#   |                   | designer  |  artist   |   <- Gemini CLI
+#   |                   | designer  |  artist   |   <- Antigravity CLI (agy)
 #   |  producer (you    |-----------+-----------+
 #   |  talk only here)  | programmer| playtester|   <- Claude Code
 #   +-------------------+-----------+-----------+
@@ -45,9 +45,9 @@ start() { # start <name> <kind> <pane> [native args...]
   fi
 }
 
-# Gemini: auto-approve file edits; shell commands still ask in the pane.
-start designer   gemini "$TOP"      --approval-mode auto_edit
-start artist     gemini "$TOP_R"    --approval-mode auto_edit
+# Antigravity CLI: auto-accept file edits; shell commands still ask in the pane.
+start designer   agy    "$TOP"      --mode accept-edits
+start artist     agy    "$TOP_R"    --mode accept-edits
 # Claude: auto-accept edits; only node/npm/npx run without asking.
 start programmer claude "$BOTTOM"   --model "$MODEL" --permission-mode acceptEdits \
   --allowedTools "Bash(node:*)"

@@ -1,0 +1,81 @@
+{
+  "gameDir": "baseline/output/game",
+  "stub": false,
+  "seeds": "1-1000",
+  "fullRange": true,
+  "runtime": "1.0",
+  "command": "node sim/run.js --game baseline/output/game --bot all --seeds 1-1000 --out results/baseline",
+  "rows": [
+    {
+      "id": "T1",
+      "label": "random win rate",
+      "threshold": "5-15%",
+      "measured": "9.1%",
+      "result": "PASS"
+    },
+    {
+      "id": "T2",
+      "label": "greedy win rate",
+      "threshold": "30-50%",
+      "measured": "0.0%",
+      "result": "FAIL"
+    },
+    {
+      "id": "T3",
+      "label": "smart win rate",
+      "threshold": "60-85%",
+      "measured": "0.0%",
+      "result": "FAIL"
+    },
+    {
+      "id": "T4",
+      "label": "tier gaps",
+      "threshold": ">= 15 points",
+      "measured": "greedy-random -9.1, smart-greedy 0.0",
+      "result": "FAIL"
+    },
+    {
+      "id": "T5",
+      "label": "crashes / softlocks",
+      "threshold": "0 / 0",
+      "measured": "6000 / 0 (3000 runs + 4000 retries)",
+      "result": "FAIL"
+    },
+    {
+      "id": "T6",
+      "label": "winnability (smart, 5 attempts)",
+      "threshold": ">= 95%",
+      "measured": "0.0%",
+      "result": "FAIL"
+    },
+    {
+      "id": "T7",
+      "label": "max loss share of one enemy (greedy+smart)",
+      "threshold": "<= 35%",
+      "measured": "no losses",
+      "result": "PASS"
+    },
+    {
+      "id": "T8",
+      "label": "max unit share in smart winning teams",
+      "threshold": "<= 70%",
+      "measured": "-",
+      "result": "NOT RUN"
+    },
+    {
+      "id": "T9",
+      "label": "determinism (replay of first 100 seeds per bot)",
+      "threshold": "0 mismatches",
+      "measured": "0 of 300",
+      "result": "PASS"
+    },
+    {
+      "id": "T10",
+      "label": "UI smoke test",
+      "threshold": "0 console errors",
+      "measured": "run `npm run smoke`",
+      "result": "SEPARATE"
+    }
+  ],
+  "lossShare": {}
+}

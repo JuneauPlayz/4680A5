@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gold">
+  <title>Gold</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- octagonal brass coin -->
+    <polygon points="22,8 42,8 56,22 56,42 42,56 22,56 8,42 8,22" fill="#C98A2C"/>
+    <polygon points="24,14 40,14 50,24 50,40 40,50 24,50 14,40 14,24" fill="#F2C96B" stroke-width="2"/>
+    <!-- stamped diamond emblem -->
+    <polygon points="32,20 42,32 32,44 22,32" fill="#C98A2C" stroke-width="2"/>
+  </g>
+</svg>

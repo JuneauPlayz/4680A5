@@ -1,0 +1,53 @@
+{
+ "economy": {
+  "sellPenalty": 2,
+  "startLives": 4
+ },
+ "tags": {
+  "bramble": {
+   "4": {
+    "atk": 0,
+    "maxHp": 1,
+    "thorns": 1
+   }
+  },
+  "brass": {
+   "2": {
+    "atk": 0
+   },
+   "4": {
+    "atk": -1
+   }
+  }
+ },
+ "enemies": {
+  "iron-phalanx": {
+   "hp": 3,
+   "atk": 1
+  },
+  "bramble-conclave": {
+   "hp": 2,
+   "atk": 1
+  },
+  "furnace-sovereign": {
+   "hp": 1,
+   "atk": 2
+  },
+  "ash-beetles": {
+   "atk": 0,
+   "hp": 0
+  },
+  "mire-stalkers": {
+   "hp": 0,
+   "atk": 0
+  },
+  "thorn-patrol": {
+   "atk": 0,
+   "hp": 0
+  },
+  "cinder-crew": {
+   "hp": -1,
+   "atk": -1
+  }
+ }
+}

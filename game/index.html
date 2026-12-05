@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bramble &amp; Brass</title>
+  <link rel="icon" href="data:,">
+  <style>
+    /* every colour is from out/art/style.md */
+    :root {
+      --bg: #181a1f; --ink: #0e1014; --brass: #c98a2c; --gold: #f2c96b;
+      --win: #8bd468; --loss: #d94e34; --hp: #d94e34; --disabled: #7d8a99;
+      --text: #f2c96b; --muted: #7d8a99;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.4 system-ui, sans-serif; }
+    main { max-width: 960px; margin: 0 auto; padding: 16px; }
+    h1 { margin: 0; font-size: 24px; }
+    h2 { margin: 0 0 8px; font-size: 16px; }
+    section { background: var(--ink); border: 2px solid var(--ink); border-radius: 8px; padding: 12px; margin-top: 12px; }
+    .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+    .bar .push { margin-left: auto; }
+    .title { display: flex; align-items: center; gap: 8px; }
+    .logo { width: 40px; height: 40px; }
+    .stat { display: flex; align-items: center; gap: 6px; }
+    .stat img { width: 28px; height: 28px; }
+    .stat b { font-size: 18px; }
+    #lives { color: var(--hp); }
+    .muted { color: var(--muted); font-size: 13px; }
+    button { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--brass); border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+    button:hover:enabled { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+    button:disabled { color: var(--disabled); border: 1px dashed var(--disabled); cursor: default; }
+    .primary:enabled { background: var(--gold); color: var(--ink); font-weight: 700; }
+    .cards { display: flex; flex-wrap: wrap; gap: 8px; }
+    .card { width: 172px; min-height: 190px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 4px; text-align: center; padding: 8px; border-radius: 6px; background: var(--bg); border: 1px solid var(--ink); }
+    .card.empty { justify-content: center; border: 1px dashed var(--disabled); background: none; color: var(--disabled); }
+    .art { position: relative; width: 56px; height: 56px; display: grid; place-items: center; font-weight: 700; color: var(--muted); }
+    .art img { position: absolute; inset: 0; width: 100%; height: 100%; background: var(--bg); }
+    .tag { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+    .tag .art { width: 28px; height: 28px; font-size: 11px; }
+    .action { margin-top: auto; font-size: 13px; }
+    button:enabled .action { color: var(--gold); font-weight: 700; }
+    button.card.locked:enabled { color: var(--disabled); border: 1px dashed var(--disabled); box-shadow: none; cursor: not-allowed; }
+    button.card.locked:enabled .action { color: var(--disabled); font-weight: 400; }
+    #team-notice { margin: 8px 0 0; color: var(--loss); }
+    #team-notice:empty { display: none; }
+    .controls { display: flex; gap: 8px; margin-top: 10px; }
+    #synergies { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .synergy-help { flex: 1 1 300px; padding: 8px; border-radius: 6px; background: var(--bg); }
+    .synergy-help p { margin: 4px 0 0; }
+    .synergy-help ul { margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; }
+    .synergy-help li { color: var(--muted); }
+    .synergy-help li.active { color: var(--win); font-weight: 700; }
+    #outcome { display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100px; text-align: center; font-size: 18px; }
+    [data-testid="result"] { display: block; font-size: 40px; font-weight: 800; }
+    [data-testid="result"].win { color: var(--win); }
+    [data-testid="result"].loss { color: var(--loss); }
+    #log { height: 260px; overflow-y: auto; margin: 8px 0 0; padding: 0; list-style: none; font-size: 13px; }
+    #log li { padding: 2px 0; border-bottom: 1px solid var(--bg); }
+    #log li.synergy, #log li.ability, #log li.thorns { color: var(--muted); }
+    #log li.defeat { color: var(--brass); }
+    #log li.result { font-weight: 700; }
+    #log li.result.win { color: var(--win); }
+    #log li.result.loss { color: var(--loss); }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="bar">
+      <div class="title">
+        <img class="logo" src="./assets/logo.svg" alt="">
+        <h1>Bramble &amp; Brass</h1>
+      </div>
+      <span class="muted">Seed <span id="seed" data-testid="seed"></span></span>
+      <button class="push" id="new-run" data-testid="new-run" type="button">New run</button>
+    </header>
+
+    <section class="bar">
+      <span class="stat">Floor <b id="floor" data-testid="floor"></b> <span class="muted" id="floor-count"></span></span>
+      <span class="stat"><img src="./assets/heart.svg" alt=""> Lives <b id="lives" data-testid="lives"></b></span>
+      <span class="stat"><img src="./assets/gold.svg" alt=""> Gold <b id="gold" data-testid="gold"></b></span>
+    </section>
+
+    <section id="outcome" aria-live="polite"></section>
+
+    <section>
+      <h2 id="enemy-title"></h2>
+      <div class="cards" id="enemy"></div>
+    </section>
+
+    <section>
+      <h2>Your team <span class="muted" id="team-count"></span></h2>
+      <p class="muted" id="team-help"></p>
+      <div class="cards" id="team"></div>
+      <p id="team-notice" role="status"></p>
+      <div id="synergies"></div>
+    </section>
+
+    <section>
+      <h2>Shop <span class="muted">click a unit to buy it</span></h2>
+      <div class="cards" id="shop"></div>
+      <div class="controls">
+        <button id="reroll" data-testid="reroll" type="button"></button>
+        <button id="fight" data-testid="fight" type="button" class="primary">Fight</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="bar">
+        <h2 id="battle-title">Battle log</h2>
+        <button class="push" id="replay" type="button">Replay</button>
+        <button id="skip" type="button">Skip to end</button>
+      </div>
+      <ol id="log"></ol>
+    </section>
+  </main>
+  <script type="module" src="./ui.js"></script>
+</body>
+</html>

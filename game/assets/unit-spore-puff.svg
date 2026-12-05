@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Spore Puff">
+  <title>Spore Puff</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- floating spores -->
+    <circle cx="13" cy="18" r="3" fill="#8BD468"/>
+    <circle cx="51" cy="15" r="2.5" fill="#8BD468"/>
+    <circle cx="53" cy="29" r="2" fill="#F2C96B"/>
+    <!-- plump stalk -->
+    <path d="M24 36 C21 45, 21 54, 32 54 C43 54, 43 45, 40 36 Z" fill="#7A5236"/>
+    <!-- eyes on stalk -->
+    <circle cx="28" cy="44" r="1.8" fill="#8BD468" stroke="none"/>
+    <circle cx="36" cy="44" r="1.8" fill="#8BD468" stroke="none"/>
+    <!-- spotted puff cap -->
+    <path d="M12 37 C10 18, 54 18, 52 37 C44 41, 20 41, 12 37 Z" fill="#3E8C4B"/>
+    <!-- glowing spots -->
+    <circle cx="23" cy="28" r="3.5" fill="#8BD468" stroke-width="1.5"/>
+    <circle cx="35" cy="23" r="4" fill="#8BD468" stroke-width="1.5"/>
+    <circle cx="43" cy="31" r="2.5" fill="#8BD468" stroke-width="1.5"/>
+  </g>
+</svg>

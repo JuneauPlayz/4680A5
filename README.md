@@ -17,10 +17,14 @@ crash counts and balance numbers, not on taste.
 | Role | Tool | Instruction file | Owns |
 |---|---|---|---|
 | Producer (coordinator, the only one I talk to) | Claude Code | [roles/producer.md](roles/producer.md) | `tasks/`, `STATUS.md`, release notes |
-| Game designer | Gemini CLI | [roles/designer.md](roles/designer.md) | rules, `game/content.json`, balance targets |
+| Game designer | Antigravity CLI (`agy`), then Codex CLI* | [roles/designer.md](roles/designer.md) | rules, `game/content.json`, balance targets |
 | Programmer | Claude Code | [roles/programmer.md](roles/programmer.md) | `game/engine.js`, `game/ui.js`, `game/index.html` |
-| Artist | Gemini CLI | [roles/artist.md](roles/artist.md) | `game/assets/*.svg`, `out/art/style.md` |
+| Artist | Antigravity CLI (`agy`), then Codex CLI* | [roles/artist.md](roles/artist.md) | `game/assets/*.svg`, `out/art/style.md` |
 | Playtester (reviewer) | Claude Code | [roles/playtester.md](roles/playtester.md) | `sim/`, `reviews/` |
+
+\* Mid-run, during the designer's round 2 fix, Antigravity hit its weekly quota. Both Antigravity panes were
+restarted as Codex CLI agents under the same Herdr names (`herdr agent start designer --kind codex …`). The
+designer picked up from its `in-progress` task file. Nothing was handed over by hand, because all state lives in files.
 
 ## Workflow
 ```mermaid
@@ -57,7 +61,7 @@ Every role file uses the same named patterns, so they are easy to compare:
 | **Quality checklist** | `## Quality checklist` | Each role self-checks against it; the playtester's cross-check list applies the same items to others' work |
 | **Few-shot** | `## Few-shot` | One example task file plus one example review finding with a good and a bad response, taken from an *unrelated* project so the examples show format without doing the work |
 | **Flipped Interaction** | `roles/producer.md` | Before planning, the producer asks me at most 3 decisive questions, each with a recommended default |
-| **Context control** | `## Context control` | Each role has explicit read-only and write-only lists; no shared CLAUDE.md/GEMINI.md, so roles don't leak into each other |
+| **Context control** | `## Context control` | Each role has explicit read-only and write-only lists; no shared CLAUDE.md/GEMINI.md/AGENTS.md, so roles don't leak into each other |
 | **Recipe / procedure** | `## Procedure` | Numbered steps including status transitions and runnable self-test commands |
 | **Contract-first** | `brief/request.md` | A fixed engine and UI contract, so the playtester builds the simulator in parallel with the programmer |
 
@@ -92,7 +96,7 @@ node sim/run.js --game game --bot smart --seeds 1-1000 --attempts 5
 
 ## Herdr setup
 All five agents run in one Herdr tab. [scripts/team-up.sh](scripts/team-up.sh) splits the tab into panes and
-starts the four workers as named Herdr agents (`herdr agent start <name> --kind gemini|claude`), then turns the
+starts the four workers as named Herdr agents (`herdr agent start <name> --kind agy|claude`), then turns the
 first pane into the producer. The producer hands out work only through `herdr agent prompt <name> "…" --wait`,
 running in the background so several roles work in parallel, and it checks the task-file status when an agent
 settles. Step-by-step instructions are in [docs/RUNBOOK.md](docs/RUNBOOK.md).

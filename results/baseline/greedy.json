@@ -1,0 +1,104 @@
+{
+  "bot": "greedy",
+  "seeds": "1-1000",
+  "attempts": 1,
+  "turnCap": 30,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 0,
+  "winRate": 0,
+  "losses": 0,
+  "crashes": 1000,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [
+    {
+      "seed": 1,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 2,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 3,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 4,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 5,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 6,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 7,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 8,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 9,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    },
+    {
+      "seed": 10,
+      "attempt": 1,
+      "result": "crash",
+      "actions": 0,
+      "error": "TypeError: Cannot read properties of undefined (reading 'teamSize') |     at Module.choose (file:///Users/cjquan/4680A5/sim/bots/greedy.js:8:58) |     at playRun (file:///Users/cjquan/4680A5/sim/play.js:54:32) |     at file:///Users/cjquan/4680A5/sim/worker.js:11:17"
+    }
+  ],
+  "battles": 0,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "1": 1000
+  },
+  "lossByEnemy": {},
+  "battlesLostByEnemy": {},
+  "lossExampleSeeds": {},
+  "unitShareInWins": {},
+  "winnable": null,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "bot": "random",
+  "seeds": "1-1000",
+  "attempts": 1,
+  "turnCap": 40,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 4,
+  "winRate": 0.4,
+  "losses": 996,
+  "crashes": 0,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [],
+  "battles": 5914,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "1": 132,
+    "2": 240,
+    "3": 128,
+    "4": 97,
+    "5": 159,
+    "6": 80,
+    "7": 98,
+    "8": 33,
+    "9": 23,
+    "10": 10
+  },
+  "lossByEnemy": {
+    "thorn-patrol": 240,
+    "ash-beetles": 132,
+    "mire-stalkers": 239,
+    "iron-phalanx": 131,
+    "cinder-crew": 225,
+    "bramble-conclave": 23,
+    "furnace-sovereign": 6
+  },
+  "battlesLostByEnemy": {
+    "ash-beetles": 969,
+    "thorn-patrol": 747,
+    "cinder-crew": 554,
+    "mire-stalkers": 460,
+    "iron-phalanx": 220,
+    "bramble-conclave": 37,
+    "furnace-sovereign": 7
+  },
+  "lossExampleSeeds": {
+    "thorn-patrol": [
+      1,
+      10,
+      20,
+      24,
+      36,
+      39,
+      40,
+      58,
+      60,
+      63
+    ],
+    "ash-beetles": [
+      2,
+      11,
+      17,
+      23,
+      28,
+      46,
+      54,
+      69,
+      73,
+      91
+    ],
+    "mire-stalkers": [
+      3,
+      13,
+      15,
+      21,
+      29,
+      30,
+      34,
+      37,
+      42,
+      45
+    ],
+    "iron-phalanx": [
+      4,
+      9,
+      19,
+      22,
+      27,
+      33,
+      35,
+      38,
+      48,
+      50
+    ],
+    "cinder-crew": [
+      5,
+      6,
+      7,
+      8,
+      12,
+      14,
+      16,
+      18,
+      25,
+      26
+    ],
+    "bramble-conclave": [
+      75,
+      158,
+      224,
+      279,
+      334,
+      380,
+      387,
+      412,
+      414,
+      431
+    ],
+    "furnace-sovereign": [
+      83,
+      145,
+      166,
+      342,
+      592,
+      613
+    ]
+  },
+  "unitShareInWins": {
+    "rivet-lance": 50,
+    "boiler-knight": 50,
+    "gear-herald": 50,
+    "sap-weaver": 50,
+    "elder-bough": 25,
+    "lantern-wisp": 25,
+    "flint-rover": 25,
+    "tin-beetle": 25,
+    "nettle-kin": 25,
+    "moss-shell": 25,
+    "spark-mite": 25
+  },
+  "winnable": null,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

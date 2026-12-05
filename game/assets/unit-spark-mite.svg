@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Spark Mite">
+  <title>Spark Mite</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tripod legs -->
+    <polygon points="20,44 10,56 16,56 25,46" fill="#7D8A99"/>
+    <polygon points="44,44 54,56 48,56 39,46" fill="#7D8A99"/>
+    <polygon points="30,46 28,57 36,57 34,46" fill="#7D8A99"/>
+    <!-- V prongs -->
+    <polygon points="20,30 13,12 19,10 26,28" fill="#C98A2C"/>
+    <polygon points="44,30 51,12 45,10 38,28" fill="#C98A2C"/>
+    <!-- central spark star -->
+    <polygon points="32,7 35,15 43,17 35,20 32,27 29,20 21,17 29,15" fill="#F2C96B" stroke-width="2"/>
+    <!-- angular body -->
+    <polygon points="18,30 46,30 50,42 42,47 22,47 14,42" fill="#C98A2C"/>
+    <!-- eye slit -->
+    <polygon points="23,36 41,36 39,41 25,41" fill="#181A1F"/>
+    <rect x="27" y="37" width="10" height="3" fill="#F2C96B" stroke="none"/>
+  </g>
+</svg>

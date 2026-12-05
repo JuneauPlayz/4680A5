@@ -1,0 +1,18 @@
+random: 7.9% wins, 0 crashes, 0 softlocks
+greedy: 33.9% wins, 0 crashes, 0 softlocks
+smart: 100.0% wins, 0 crashes, 0 softlocks
+┌─────────┬───────┬────────────────────┬─────────────────────────────────────────┬────────────┐
+│ (index) │ id    │ threshold          │ measured                                │ result     │
+├─────────┼───────┼────────────────────┼─────────────────────────────────────────┼────────────┤
+│ 0       │ 'T1'  │ '5-15%'            │ '7.9%'                                  │ 'PASS'     │
+│ 1       │ 'T2'  │ '30-50%'           │ '33.9%'                                 │ 'PASS'     │
+│ 2       │ 'T3'  │ '60-85%'           │ '100.0%'                                │ 'FAIL'     │
+│ 3       │ 'T4'  │ '>= 15 points'     │ 'greedy-random 26.0, smart-greedy 66.1' │ 'PASS'     │
+│ 4       │ 'T5'  │ '0 / 0'            │ '0 / 0 (3000 runs + 0 retries)'         │ 'PASS'     │
+│ 5       │ 'T6'  │ '>= 95%'           │ '100.0%'                                │ 'PASS'     │
+│ 6       │ 'T7'  │ '<= 35%'           │ 'furnace-sovereign 34.2%'               │ 'PASS'     │
+│ 7       │ 'T8'  │ '<= 70%'           │ 'boiler-knight 54.1%'                   │ 'PASS'     │
+│ 8       │ 'T9'  │ '0 mismatches'     │ '0 of 300'                              │ 'PASS'     │
+│ 9       │ 'T10' │ '0 console errors' │ 'run `npm run smoke`'                   │ 'SEPARATE' │
+└─────────┴───────┴────────────────────┴─────────────────────────────────────────┴────────────┘
+report: /Users/cjquan/4680A5/results/round-4/report.md  per-run detail: /Users/cjquan/4680A5/sim/out/round-4

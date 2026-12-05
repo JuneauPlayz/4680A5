@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Thorn Patrol">
+  <title>Thorn Patrol</title>
+  <g stroke="#0E1014" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- jagged briar ruff spikes -->
+    <polygon points="18,22 9,10 26,16" fill="#3E8C4B"/>
+    <polygon points="46,22 55,10 38,16" fill="#3E8C4B"/>
+    <polygon points="15,34 6,36 16,42" fill="#7A5236"/>
+    <polygon points="49,34 58,36 48,42" fill="#7A5236"/>
+    <!-- fierce hound head -->
+    <polygon points="19,19 45,19 50,34 40,51 24,51 14,34" fill="#7A5236"/>
+    <!-- dark muzzle & fangs -->
+    <polygon points="24,38 40,38 36,53 28,53" fill="#181A1F"/>
+    <polygon points="26,43 29,50 31,43" fill="#F2C96B" stroke-width="1.5"/>
+    <polygon points="38,43 35,50 33,43" fill="#F2C96B" stroke-width="1.5"/>
+    <!-- glowing ember eyes -->
+    <polygon points="21,27 29,31 22,33" fill="#D94E34" stroke="none"/>
+    <polygon points="43,27 35,31 42,33" fill="#D94E34" stroke="none"/>
+  </g>
+</svg>

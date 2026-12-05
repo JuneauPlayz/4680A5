@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bramble">
+  <title>Bramble</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- curved organic vine arc -->
+    <path d="M14 45 C8 30, 15 12, 32 11 C48 10, 56 23, 52 39 L48 38 C51 25, 44 15, 32 16 C18 17, 13 31, 18 43 Z" fill="#7A5236"/>
+    <!-- thorns on vine -->
+    <polygon points="13,26 6,22 14,20" fill="#7A5236"/>
+    <polygon points="35,12 37,5 41,13" fill="#7A5236"/>
+    <polygon points="51,28 58,26 51,34" fill="#7A5236"/>
+    <!-- vibrant twin leaves -->
+    <path d="M31 48 C18 47, 15 31, 29 24 C36 31, 37 41, 31 48 Z" fill="#3E8C4B"/>
+    <path d="M31 48 C31 35, 39 24, 51 27 C50 40, 41 49, 31 48 Z" fill="#8BD468"/>
+    <path d="M31 48 L27 32 M31 48 L43 33" fill="none" stroke="#0E1014" stroke-width="1.8"/>
+  </g>
+</svg>

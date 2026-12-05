@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: economy: buy, sell refund, reroll, team limit
+ok 1 - economy: buy, sell refund, reroll, team limit
+  ---
+  duration_ms: 1.037541
+  type: 'test'
+  ...
+# Subtest: team order: duplicates take own slots, bought order kept, sell shifts forward
+ok 2 - team order: duplicates take own slots, bought order kept, sell shifts forward
+  ---
+  duration_ms: 0.174833
+  type: 'test'
+  ...
+# Subtest: sell is legal only when the team is full (Boss decision on R1-F1)
+ok 3 - sell is legal only when the team is full (Boss decision on R1-F1)
+  ---
+  duration_ms: 0.123542
+  type: 'test'
+  ...
+# Subtest: lives: loss retries the floor with loss income; last life ends the run; win income
+ok 4 - lives: loss retries the floor with loss income; last life ends the run; win income
+  ---
+  duration_ms: 0.721833
+  type: 'test'
+  ...
+# Subtest: mutual knockout is a loss
+ok 5 - mutual knockout is a loss
+  ---
+  duration_ms: 0.189583
+  type: 'test'
+  ...
+# Subtest: turn cap: loss with reason turn-cap
+ok 6 - turn cap: loss with reason turn-cap
+  ---
+  duration_ms: 0.53325
+  type: 'test'
+  ...
+# Subtest: shield absorbs first; firstAttack only once
+ok 7 - shield absorbs first; firstAttack only once
+  ---
+  duration_ms: 0.155125
+  type: 'test'
+  ...
+# Subtest: thorns hit back after the clash
+ok 8 - thorns hit back after the clash
+  ---
+  duration_ms: 0.163583
+  type: 'test'
+  ...
+# Subtest: healSelf is capped at max HP
+ok 9 - healSelf is capped at max HP
+  ---
+  duration_ms: 0.266834
+  type: 'test'
+  ...
+# Subtest: onDefeat damage can kill the next enemy
+ok 10 - onDefeat damage can kill the next enemy
+  ---
+  duration_ms: 0.273625
+  type: 'test'
+  ...
+# Subtest: buffNextAllyAtk goes to the unit behind
+ok 11 - buffNextAllyAtk goes to the unit behind
+  ---
+  duration_ms: 0.128
+  type: 'test'
+  ...
+# Subtest: endOfTurn works only from behind a living ally
+ok 12 - endOfTurn works only from behind a living ally
+  ---
+  duration_ms: 0.134792
+  type: 'test'
+  ...
+# Subtest: synergy: highest bonus only, duplicates count, overclock at 4 brass
+ok 13 - synergy: highest bonus only, duplicates count, overclock at 4 brass
+  ---
+  duration_ms: 0.238792
+  type: 'test'
+  ...
+# Subtest: start-of-battle team buffs include the source and only its tag
+ok 14 - start-of-battle team buffs include the source and only its tag
+  ---
+  duration_ms: 0.07725
+  type: 'test'
+  ...
+# Subtest: an unfinished run is never over and fight is always legal
+ok 15 - an unfinished run is never over and fight is always legal
+  ---
+  duration_ms: 0.036666
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 36.939542

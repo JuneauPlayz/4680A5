@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Moss Shell">
+  <title>Moss Shell</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- stubby feet -->
+    <ellipse cx="22" cy="50" rx="5" ry="4" fill="#7A5236"/>
+    <ellipse cx="44" cy="50" rx="5" ry="4" fill="#7A5236"/>
+    <!-- peeking head -->
+    <circle cx="13" cy="40" r="6" fill="#7A5236"/>
+    <circle cx="11" cy="39" r="1.5" fill="#F2C96B" stroke="none"/>
+    <!-- domed shell -->
+    <path d="M16 46 C16 25, 52 25, 52 46 Z" fill="#3E8C4B"/>
+    <!-- bark belly rim -->
+    <path d="M14 46 Q34 50 54 46 L52 42 Q34 45 16 42 Z" fill="#7A5236"/>
+    <!-- moss tuft & sprout on top -->
+    <path d="M25 28 Q34 21 43 28 Q34 32 25 28 Z" fill="#8BD468"/>
+    <path d="M34 24 C34 15, 25 12, 23 17 C26 21, 31 22, 34 24 Z" fill="#8BD468"/>
+    <path d="M34 24 C36 14, 44 13, 45 18 C42 22, 37 22, 34 24 Z" fill="#3E8C4B"/>
+  </g>
+</svg>

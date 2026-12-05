@@ -1,0 +1,110 @@
+{
+  "title": "Lanternfen",
+  "rules": {
+    "startGold": 8,
+    "income": 6,
+    "winBonus": 1,
+    "startLives": 3,
+    "shopSize": 4,
+    "teamSize": 5,
+    "rerollCost": 1,
+    "sellRate": 0.5,
+    "maxLevel": 3,
+    "levelMult": [1, 1.7, 2.5],
+    "turnCap": 30,
+    "gloomStart": 15,
+    "gloomStep": 2,
+    "shopWeightsByFloor": [
+      { "2": 10, "3": 4, "4": 0 },
+      { "2": 10, "3": 5, "4": 0 },
+      { "2": 9, "3": 6, "4": 1 },
+      { "2": 8, "3": 7, "4": 2 },
+      { "2": 7, "3": 7, "4": 3 },
+      { "2": 6, "3": 8, "4": 4 },
+      { "2": 6, "3": 8, "4": 5 },
+      { "2": 5, "3": 8, "4": 6 },
+      { "2": 5, "3": 8, "4": 6 },
+      { "2": 5, "3": 8, "4": 7 }
+    ]
+  },
+  "effectText": {
+    "burnOnHit": "Hits add {n} burn",
+    "poisonOnHit": "Hits add {n} poison",
+    "thorns": "Deals {n} back when hit",
+    "heal": "Heals the most hurt ally {n} each turn",
+    "shieldSelf": "Starts with a {n} shield",
+    "shieldAll": "Gives all allies a {n} shield at start",
+    "rallyAtk": "Other allies get +{n} attack",
+    "armor": "Takes {n} less from each hit",
+    "grow": "+{n} attack every round",
+    "regen": "Regains {n} each round",
+    "lifesteal": "Regains {n} when it wounds",
+    "splashPct": "Also hits a second foe for {pct}%"
+  },
+  "targetText": { "back": "Attacks the back line", "weakest": "Attacks the weakest foe" },
+  "tags": [
+    {
+      "id": "ember",
+      "name": "Ember",
+      "text": "Ember units hit harder; at 4 their blows also burn.",
+      "tiers": [
+        { "count": 2, "scope": "tag", "atkPct": 0.2, "text": "Ember units +20% attack" },
+        { "count": 4, "scope": "tag", "atkPct": 0.45, "burnOnHit": 2, "text": "Ember units +45% attack and +2 burn" }
+      ]
+    },
+    {
+      "id": "mire",
+      "name": "Mire",
+      "text": "The whole team regrows; at 4 it also grows tougher.",
+      "tiers": [
+        { "count": 2, "scope": "all", "regen": 1, "text": "All allies regain 1 each round" },
+        { "count": 4, "scope": "all", "regen": 2, "hpPct": 0.3, "text": "All allies +30% health, regain 2 each round" }
+      ]
+    }
+  ],
+  "units": [
+    { "id": "wickling", "name": "Wickling", "tag": "ember", "cost": 2, "hp": 16, "atk": 4, "speed": 6, "line": 2, "effects": { "burnOnHit": 2 } },
+    { "id": "cindernewt", "name": "Cinder Newt", "tag": "ember", "cost": 2, "hp": 24, "atk": 4, "speed": 4, "line": 1, "effects": { "thorns": 2 } },
+    { "id": "bellowstoad", "name": "Bellows Toad", "tag": "ember", "cost": 3, "hp": 22, "atk": 4, "speed": 3, "line": 2, "effects": { "rallyAtk": 2 } },
+    { "id": "flaremoth", "name": "Flare Moth", "tag": "ember", "cost": 3, "hp": 17, "atk": 7, "speed": 8, "line": 3, "target": "back", "effects": {} },
+    { "id": "kilnshell", "name": "Kiln Tortoise", "tag": "ember", "cost": 4, "hp": 38, "atk": 6, "speed": 2, "line": 0, "effects": { "shieldSelf": 10 } },
+    { "id": "sprigimp", "name": "Sprig Imp", "tag": "mire", "cost": 2, "hp": 17, "atk": 3, "speed": 5, "line": 3, "effects": { "heal": 3 } },
+    { "id": "puffcap", "name": "Puffcap", "tag": "mire", "cost": 2, "hp": 19, "atk": 3, "speed": 4, "line": 2, "effects": { "poisonOnHit": 1 } },
+    { "id": "bramblehog", "name": "Bramble Hog", "tag": "mire", "cost": 3, "hp": 31, "atk": 5, "speed": 3, "line": 1, "effects": { "thorns": 3 } },
+    { "id": "reedheron", "name": "Reed Heron", "tag": "mire", "cost": 3, "hp": 20, "atk": 7, "speed": 7, "line": 3, "target": "weakest", "effects": {} },
+    { "id": "elderstump", "name": "Elder Stump", "tag": "mire", "cost": 4, "hp": 36, "atk": 5, "speed": 1, "line": 0, "effects": { "shieldAll": 5 } },
+    { "id": "tinsentry", "name": "Tin Sentry", "tag": null, "cost": 2, "hp": 25, "atk": 5, "speed": 3, "line": 1, "effects": { "armor": 1 } },
+    { "id": "galeferret", "name": "Gale Ferret", "tag": null, "cost": 4, "hp": 24, "atk": 8, "speed": 9, "line": 2, "effects": { "splashPct": 0.5 } }
+  ],
+  "foes": [
+    { "id": "siltcrab", "name": "Silt Crab", "hp": 18, "atk": 4, "speed": 3, "line": 1, "effects": { "armor": 1 } },
+    { "id": "drownwisp", "name": "Drowned Wisp", "hp": 12, "atk": 4, "speed": 7, "line": 3, "effects": { "burnOnHit": 1 } },
+    { "id": "thornling", "name": "Thornling", "hp": 20, "atk": 4, "speed": 4, "line": 1, "effects": { "thorns": 2 } },
+    { "id": "mudcantor", "name": "Mud Cantor", "hp": 18, "atk": 3, "speed": 5, "line": 3, "effects": { "heal": 3 } },
+    { "id": "rustwarden", "name": "Rust Warden", "hp": 34, "atk": 5, "speed": 2, "line": 0, "effects": { "shieldSelf": 8 } },
+    { "id": "bogleech", "name": "Bog Leech", "hp": 22, "atk": 5, "speed": 5, "line": 2, "effects": { "lifesteal": 3 } },
+    { "id": "gloamstalker", "name": "Gloam Stalker", "hp": 20, "atk": 7, "speed": 8, "line": 3, "target": "weakest", "effects": {} },
+    { "id": "beacon", "name": "The Hollow Beacon", "hp": 120, "atk": 9, "speed": 4, "line": 2, "effects": { "splashPct": 0.5, "grow": 1 } }
+  ],
+  "enemies": [
+    { "id": "scuttlers", "name": "Silt Scuttlers", "boss": false, "squad": ["siltcrab", "siltcrab", "siltcrab"] },
+    { "id": "lamps", "name": "Drowned Lamps", "boss": false, "squad": ["siltcrab", "drownwisp", "drownwisp", "drownwisp"] },
+    { "id": "choir", "name": "Thorn Choir", "boss": false, "squad": ["thornling", "thornling", "mudcantor", "mudcantor"] },
+    { "id": "wardens", "name": "Rust Wardens", "boss": false, "squad": ["rustwarden", "rustwarden", "drownwisp", "mudcantor"] },
+    { "id": "leechcourt", "name": "Leech Court", "boss": false, "squad": ["thornling", "bogleech", "bogleech", "bogleech", "mudcantor"] },
+    { "id": "stalkers", "name": "Gloam Stalkers", "boss": false, "squad": ["rustwarden", "thornling", "gloamstalker", "gloamstalker", "gloamstalker"] },
+    { "id": "beaconboss", "name": "The Hollow Beacon", "boss": true, "squad": ["rustwarden", "beacon", "mudcantor"] }
+  ],
+  "floors": [
+    { "enemy": "scuttlers", "scale": 0.7 },
+    { "enemy": "lamps", "scale": 0.8 },
+    { "enemy": "choir", "scale": 0.9 },
+    { "enemy": "scuttlers", "scale": 1.5 },
+    { "enemy": "wardens", "scale": 1.1 },
+    { "enemy": "lamps", "scale": 1.6 },
+    { "enemy": "leechcourt", "scale": 1.3 },
+    { "enemy": "choir", "scale": 1.8 },
+    { "enemy": "stalkers", "scale": 1.5 },
+    { "enemy": "beaconboss", "scale": 1.6 }
+  ]
+}

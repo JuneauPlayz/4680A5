@@ -1,0 +1,11 @@
+{
+  "name": "lanternfen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "play": "npx http-server game",
+    "sim": "node sim/run.js",
+    "test": "node --test sim/engine.test.mjs",
+    "smoke": "node sim/smoke.mjs"
+  }
+}

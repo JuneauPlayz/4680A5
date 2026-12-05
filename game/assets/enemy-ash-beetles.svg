@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ash Beetles">
+  <title>Ash Beetles</title>
+  <g stroke="#0E1014" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- back ash beetle -->
+    <path d="M12 31 C12 17, 36 17, 36 31 L34 38 L14 38 Z" fill="#7D8A99"/>
+    <path d="M18 22 L20 35 M28 21 L27 35" fill="none" stroke-width="2"/>
+    <circle cx="19" cy="29" r="2" fill="#D94E34" stroke="none"/>
+    <!-- front ash beetle -->
+    <path d="M24 47 C24 31, 52 31, 52 47 L49 54 L27 54 Z" fill="#181A1F" stroke="#7D8A99" stroke-width="2"/>
+    <path d="M26 46 C26 33, 50 33, 50 46 Z" fill="#7D8A99"/>
+    <!-- dark segmented ash carapace -->
+    <path d="M35 35 L35 51 M43 37 L42 51" fill="none" stroke-width="2"/>
+    <!-- ember eyes & mandibles -->
+    <polygon points="27,49 21,54 29,53" fill="#D94E34" stroke-width="2"/>
+    <circle cx="31" cy="43" r="2.2" fill="#D94E34" stroke="none"/>
+  </g>
+</svg>

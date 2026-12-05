@@ -1,0 +1,40 @@
+{
+  "bot": "smart",
+  "seeds": "1-1000",
+  "attempts": 5,
+  "turnCap": 40,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 1000,
+  "winRate": 100,
+  "losses": 0,
+  "crashes": 0,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [],
+  "battles": 10000,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "10": 1000
+  },
+  "lossByEnemy": {},
+  "battlesLostByEnemy": {},
+  "lossExampleSeeds": {},
+  "unitShareInWins": {
+    "boiler-knight": 54.1,
+    "elder-bough": 45.8,
+    "rivet-lance": 27.4,
+    "nettle-kin": 12.2,
+    "gear-herald": 9.7,
+    "sap-weaver": 3.6
+  },
+  "winnable": 100,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

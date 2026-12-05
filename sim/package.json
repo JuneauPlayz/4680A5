@@ -1,0 +1,14 @@
+{
+  "name": "sim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sim": "node run.js --game ../game --bot all --seeds 1-1000 --out ../results/latest",
+    "check": "node check.js --game ../game",
+    "smoke": "playwright test smoke.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "http-server": "^14.1.1"
+  }
+}

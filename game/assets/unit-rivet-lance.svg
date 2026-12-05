@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rivet Lance">
+  <title>Rivet Lance</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wide angular crossguard -->
+    <polygon points="10,41 24,35 40,35 54,41 44,47 20,47" fill="#7D8A99"/>
+    <!-- lower pommel/base -->
+    <polygon points="26,47 38,47 35,57 29,57" fill="#C98A2C"/>
+    <!-- tall spearhead lance blade -->
+    <polygon points="32,6 42,37 32,43 22,37" fill="#C98A2C"/>
+    <!-- bright bevel facet -->
+    <polygon points="32,6 32,43 22,37" fill="#F2C96B"/>
+    <!-- central rivet seam -->
+    <line x1="32" y1="12" x2="32" y2="41"/>
+    <circle cx="32" cy="21" r="1.8" fill="#181A1F" stroke="none"/>
+    <circle cx="32" cy="29" r="1.8" fill="#181A1F" stroke="none"/>
+    <circle cx="17" cy="41" r="1.8" fill="#F2C96B" stroke="none"/>
+    <circle cx="47" cy="41" r="1.8" fill="#F2C96B" stroke="none"/>
+  </g>
+</svg>

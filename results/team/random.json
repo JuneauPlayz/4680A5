@@ -1,0 +1,109 @@
+{
+  "bot": "random",
+  "seeds": "1-1000",
+  "attempts": 1,
+  "turnCap": 40,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 79,
+  "winRate": 7.9,
+  "losses": 921,
+  "crashes": 0,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [],
+  "battles": 12036,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "2": 1,
+    "5": 2,
+    "7": 418,
+    "8": 172,
+    "9": 214,
+    "10": 193
+  },
+  "lossByEnemy": {
+    "bramble-conclave": 214,
+    "iron-phalanx": 590,
+    "furnace-sovereign": 114,
+    "mire-stalkers": 2,
+    "thorn-patrol": 1
+  },
+  "battlesLostByEnemy": {
+    "iron-phalanx": 3070,
+    "bramble-conclave": 756,
+    "mire-stalkers": 73,
+    "ash-beetles": 422,
+    "furnace-sovereign": 337,
+    "thorn-patrol": 119,
+    "cinder-crew": 10
+  },
+  "lossExampleSeeds": {
+    "bramble-conclave": [
+      2,
+      6,
+      7,
+      13,
+      14,
+      15,
+      21,
+      23,
+      25,
+      32
+    ],
+    "iron-phalanx": [
+      3,
+      5,
+      8,
+      9,
+      11,
+      12,
+      16,
+      17,
+      18,
+      19
+    ],
+    "furnace-sovereign": [
+      10,
+      20,
+      34,
+      45,
+      47,
+      48,
+      54,
+      57,
+      58,
+      59
+    ],
+    "mire-stalkers": [
+      514,
+      701
+    ],
+    "thorn-patrol": [
+      838
+    ]
+  },
+  "unitShareInWins": {
+    "elder-bough": 56.962025316455694,
+    "boiler-knight": 55.69620253164557,
+    "nettle-kin": 40.50632911392405,
+    "gear-herald": 39.24050632911393,
+    "sap-weaver": 39.24050632911393,
+    "spark-mite": 31.645569620253166,
+    "rivet-lance": 29.11392405063291,
+    "tin-beetle": 29.11392405063291,
+    "spore-puff": 20.253164556962027,
+    "moss-shell": 17.72151898734177,
+    "lantern-wisp": 6.329113924050633,
+    "flint-rover": 5.063291139240507
+  },
+  "winnable": null,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

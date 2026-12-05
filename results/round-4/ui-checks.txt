@@ -1,0 +1,36 @@
+
+Running 20 tests using 1 worker
+
+  ✓   1 [chromium] › ui.spec.js:23:3 › UI parity with the engine: greedy seed 1 (12.3s)
+  ✓   2 [chromium] › ui.spec.js:23:3 › UI parity with the engine: greedy seed 12 (14.8s)
+  ✓   3 [chromium] › ui.spec.js:23:3 › UI parity with the engine: greedy seed 3 (15.8s)
+  ✓   4 [chromium] › ui.spec.js:23:3 › UI parity with the engine: smart seed 412 (12.2s)
+  ✓   5 [chromium] › ui.spec.js:23:3 › UI parity with the engine: random seed 2 (20.6s)
+  ✓   6 [chromium] › ui.spec.js:46:1 › playback, replay, skip, new run, bad seed (1.4s)
+  ✓   7 [chromium] › ui.spec.js:75:1 › R1-F6 and R1-F7: only style.md colours; logo, coin and heart shown (88ms)
+  ✓   8 [chromium] › ui.spec.js:90:1 › R1-F8 and sell lock: synergy values, active tier, tag icon size, locked sell explains itself (475ms)
+greedy seed 1 watch: loss; 33 lines; lives 1 held, 0 after; result after 11424 ms (357 ms per line)
+  ✓   9 [chromium] › ui.spec.js:134:3 › run-ending battle: greedy seed 1 (watch) (12.0s)
+greedy seed 12 watch: loss; 40 lines; lives 1 held, 0 after; result after 13952 ms (358 ms per line)
+  ✓  10 [chromium] › ui.spec.js:134:3 › run-ending battle: greedy seed 12 (watch) (14.5s)
+greedy seed 4 watch: loss; 42 lines; lives 1 held, 0 after; result after 14456 ms (353 ms per line)
+  ✓  11 [chromium] › ui.spec.js:134:3 › run-ending battle: greedy seed 4 (watch) (15.2s)
+random seed 1 watch: win; 34 lines; lives 3 held, 3 after; result after 11914 ms (361 ms per line)
+  ✓  12 [chromium] › ui.spec.js:134:3 › run-ending battle: random seed 1 (watch) (14.8s)
+greedy seed 1 skip: loss; 33 lines; lives 1 held, 0 after; result after 70 ms
+  ✓  13 [chromium] › ui.spec.js:134:3 › run-ending battle: greedy seed 1 (skip) (665ms)
+greedy seed 4 replay-then-skip: loss; 42 lines; lives 1 held, 0 after; result after 104 ms
+  ✓  14 [chromium] › ui.spec.js:134:3 › run-ending battle: greedy seed 4 (replay-then-skip) (771ms)
+greedy seed 1: loss, team 5, ways tried [fight,reroll,team], gold change per fight [5,5,5,5,5,5,4,4,4,4,0]
+  ✓  15 [chromium] › ui.spec.js:204:3 › R3-F1: no run-over clue on controls while the last battle plays (greedy seed 1) (14.0s)
+greedy seed 4: loss, team 5, ways tried [fight,reroll,team], gold change per fight [5,5,5,5,5,5,5,5,5,4,4,4,4,0]
+  ✓  16 [chromium] › ui.spec.js:204:3 › R3-F1: no run-over clue on controls while the last battle plays (greedy seed 4) (17.6s)
+random seed 1: win, team 5, ways tried [fight,reroll,team], gold change per fight [5,5,5,5,5,5,5,4,5,4,5,0]
+  ✓  17 [chromium] › ui.spec.js:204:3 › R3-F1: no run-over clue on controls while the last battle plays (random seed 1) (23.1s)
+smart seed 1: win, team 5, ways tried [fight,reroll,team], gold change per fight [5,5,5,5,5,5,5,5,5,0]
+  ✓  18 [chromium] › ui.spec.js:204:3 › R3-F1: no run-over clue on controls while the last battle plays (smart seed 1) (15.5s)
+random seed 3: loss, team 4, ways tried [fight,reroll], gold change per fight [5,5,5,5,4,5,5,4,4,4,0]
+  ✓  19 [chromium] › ui.spec.js:204:3 › R3-F1: no run-over clue on controls while the last battle plays (random seed 3) (17.4s)
+  ✓  20 [chromium] › ui.spec.js:254:1 › icon sheet at 64 px and 32 px (185ms)
+
+  20 passed (3.7m)

@@ -32,9 +32,9 @@ If nothing decisive is missing, say so in one line and continue.
 ## Team and routing
 | Role | Tool | Owns |
 |---|---|---|
-| designer | Gemini CLI | rules, `game/content.json`, balance targets, acceptance criteria |
+| designer | Antigravity CLI (agy) | rules, `game/content.json`, balance targets, acceptance criteria |
 | programmer | Claude Code | `game/engine.js`, `game/ui.js`, `game/index.html` |
-| artist | Gemini CLI | `game/assets/*.svg`, `out/art/style.md` |
+| artist | Antigravity CLI (agy) | `game/assets/*.svg`, `out/art/style.md` |
 | playtester (reviewer) | Claude Code | `sim/`, `reviews/round-N.md` |
 
 | Finding type | Route to |
@@ -150,7 +150,7 @@ Your action: set `tasks/designer.md` to `needs-revision`, add `F2` under Revisio
 suggested fix, update STATUS.md, then re-dispatch the designer (see Dispatch and wait).
 
 ## Dispatch and wait (Herdr)
-Your teammates run as named Herdr agents in the same workspace: `designer`, `artist` (Gemini CLI), `programmer`,
+Your teammates run as named Herdr agents in the same workspace: `designer`, `artist` (Antigravity CLI), `programmer`,
 `playtester` (Claude Code). You reach them only through the `herdr` CLI, never by pasting their work anywhere.
 
 - **See the team:** `herdr agent list`
@@ -161,7 +161,9 @@ Your teammates run as named Herdr agents in the same workspace: `designer`, `art
   ```
 - **Re-dispatch** after a review: `herdr agent prompt <name> "tasks/<name>.md is now needs-revision. Read it and fix the routed findings." --wait`
   (background as well).
-- **When a dispatch returns:** read the status line of that role's task file. `done` → update STATUS.md and
+- **When a dispatch returns:** read the status line of that role's task file. The task file is the source of
+  truth: an Antigravity agent can look `idle` while background work is still running, so an idle pane alone does
+  not mean the work is done. `done` → update STATUS.md and
   dispatch whatever it unblocks. Anything else → `herdr agent read <name> --source recent-unwrapped --lines 40` to
   see why.
 - **If a result says `blocked` or `agent_blocked`:** the agent is waiting at an approval or question in its own pane.

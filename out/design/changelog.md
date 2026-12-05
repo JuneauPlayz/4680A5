@@ -1,0 +1,9 @@
+# Round 2 design changelog
+
+- R1-F1: economy.sellOnlyWhenFull absent/false → true; `sell` is legal only at a full team, preventing random runs from repeatedly selling down to an empty team.
+- R1-F2: `iron-phalanx` hp/atk deltas became `brass-bulwark` 8/3 → 11/4, `piston-guard` 7/3 → 10/4, `piston-striker` 6/4 → 10/5, and `valve-watcher` 5/3 → 8/4; `bramble-conclave` members each received hp +2 and atk +1; `furnace-sovereign` members received atk +1 and the per-member hp changes recorded under R1-F5. The complete set of round-2 changes moved greedy T2 from 86.5% to 33.9% and preserved the T4 gap; the enemy-team changes alone measured 40.6%.
+- R1-F3: `boiler-knight.ability.value` 3 → 2 (start-of-battle Brass shield); Boss decision T3.A accepts smart win rate 100% as a known T3 failure. No copy limit or silent smart-bot change was made.
+- R1-F4: no separate number; the R1-F2 late-floor retune is expected to keep greedy–random and smart–greedy gaps at least 15 percentage points.
+- R1-F5: `economy.startLives` 3 → 5; `furnace-sovereign` hp/atk changed `slag-warden` 9/3 → 12/4, `cinder-ram` 7/4 → 11/5, `ember-herald` 6/3 → 10/4, and `sovereign-core` 11/4 → 14/5; this shifted difficulty out of the boss enough for T7 to measure 34.2% while keeping T1 7.9% and T2 33.9% in range.
+- R1-F11: conflicting duplicate enemy member definitions → one stable definition per member id; the third `cinder-crew` member was renamed `spark-gnat` → `cinder-wasp`, `thorn-lurker` is distinct from `thorn-stalker`, and `spark-gnat`/`piston-guard` each have one consistent stat-and-ability record.
+- R1-F12: rules and bot readings made explicit: team-wide buffs include their source; clash `playerDamage` is damage dealt by the player unit; off-tag means the other tag only (neutral is not off-tag); replacement requires a smart-score improvement of at least 3.

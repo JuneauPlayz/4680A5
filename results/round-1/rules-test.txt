@@ -1,0 +1,40 @@
+  ...
+# Subtest: buffNextAllyAtk goes to the unit behind
+ok 10 - buffNextAllyAtk goes to the unit behind
+  ---
+  duration_ms: 0.280584
+  type: 'test'
+  ...
+# Subtest: endOfTurn works only from behind a living ally
+ok 11 - endOfTurn works only from behind a living ally
+  ---
+  duration_ms: 0.188292
+  type: 'test'
+  ...
+# Subtest: synergy: highest bonus only, duplicates count, overclock at 4 brass
+ok 12 - synergy: highest bonus only, duplicates count, overclock at 4 brass
+  ---
+  duration_ms: 0.245084
+  type: 'test'
+  ...
+# Subtest: start-of-battle team buffs include the source and only its tag
+ok 13 - start-of-battle team buffs include the source and only its tag
+  ---
+  duration_ms: 0.073791
+  type: 'test'
+  ...
+# Subtest: an unfinished run is never over and fight is always legal
+ok 14 - an unfinished run is never over and fight is always legal
+  ---
+  duration_ms: 0.058709
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.549708

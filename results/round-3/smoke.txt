@@ -1,0 +1,28 @@
+seed 1
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › smoke.spec.js:10:1 › seed 1: load, buy, fight, reach result, no console errors (12.7s)
+
+  1 passed (13.7s)
+seed 3
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › smoke.spec.js:10:1 › seed 3: load, buy, fight, reach result, no console errors (16.7s)
+
+  1 passed (17.4s)
+seed 12
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › smoke.spec.js:10:1 › seed 12: load, buy, fight, reach result, no console errors (13.7s)
+
+  1 passed (14.4s)
+seed 412
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › smoke.spec.js:10:1 › seed 412: load, buy, fight, reach result, no console errors (18.6s)
+
+  1 passed (19.4s)

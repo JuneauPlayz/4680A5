@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mire Stalkers">
+  <title>Mire Stalkers</title>
+  <g stroke="#0E1014" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- raised bog-toad eye domes -->
+    <circle cx="21" cy="20" r="8" fill="#3E8C4B"/>
+    <circle cx="43" cy="20" r="8" fill="#3E8C4B"/>
+    <!-- wide squat mire toad body -->
+    <path d="M10 38 C10 24, 54 24, 54 38 C56 49, 46 54, 32 54 C18 54, 8 49, 10 38 Z" fill="#7A5236"/>
+    <!-- dark bog throat & jagged maw -->
+    <path d="M14 40 Q32 48 50 40 L46 49 Q32 54 18 49 Z" fill="#181A1F"/>
+    <!-- spore fangs -->
+    <polygon points="21,42 24,48 27,43" fill="#8BD468" stroke-width="1.5"/>
+    <polygon points="43,42 40,48 37,43" fill="#8BD468" stroke-width="1.5"/>
+    <!-- glowing ember toad eyes -->
+    <circle cx="21" cy="20" r="3.5" fill="#D94E34" stroke="none"/>
+    <circle cx="43" cy="20" r="3.5" fill="#D94E34" stroke="none"/>
+    <rect x="19" y="19" width="4" height="2" fill="#181A1F" stroke="none"/>
+    <rect x="41" y="19" width="4" height="2" fill="#181A1F" stroke="none"/>
+  </g>
+</svg>

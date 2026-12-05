@@ -1,6 +1,6 @@
 # Runbook: baseline, then the team
 
-Tool versions used: herdr 0.9.5, Claude Code 2.1.335, Gemini CLI 0.72.0, Node 22.20.
+Tool versions used: herdr 0.9.5, Claude Code 2.1.335, Antigravity CLI (agy) 1.5.23, Node 22.20.
 Claude runs on `sonnet` in both the baseline and the team, so the comparison is like-for-like.
 
 ## 0. Sign in once (no keys in chat)
@@ -8,9 +8,10 @@ Claude runs on `sonnet` in both the baseline and the team, so the comparison is 
 claude
 ```
 ```bash
-gemini
+agy
 ```
-Finish each browser sign-in, then exit with `/exit` (Claude) and `/quit` (Gemini).
+Finish each browser sign-in, then exit. (Gemini CLI's Google sign-in no longer works for individual accounts,
+so the designer and artist run on the Antigravity CLI.)
 
 ## 1. Baseline: one AI, one prompt (do this BEFORE the team run)
 It runs in a folder **outside** the repo, so it can't see the role files.
@@ -37,7 +38,7 @@ In the first pane:
 ```bash
 bash scripts/team-up.sh
 ```
-The script splits the tab into 5 panes, starts and names the 4 workers (`designer` and `artist` on Gemini,
+The script splits the tab into 5 panes, starts and names the 4 workers (`designer` and `artist` on Antigravity CLI,
 `programmer` and `playtester` on Claude), then turns your pane into the producer. If a pane shows a
 "trust this folder" or sign-in prompt, answer it in that pane. The workers sit idle until the producer
 dispatches them.
@@ -54,9 +55,18 @@ Herdr keys: the prefix is `ctrl+b`. `prefix+?` lists keys, `prefix+q` detaches, 
 Good moments to record for the demo: the producer's questions, all 5 panes working at once, the round-1
 FAIL table, a re-dispatch, and the round-2 before → after table.
 
+## If a tool runs out of quota mid-run
+This happened with Antigravity. Exit the agent in its pane (`Ctrl+C` until you see a shell prompt). Then, **from a terminal
+outside that pane** (running it inside the pane makes the pane look busy), start a replacement under the same name:
+```bash
+herdr agent start designer --kind codex --pane <pane-id> --timeout 60000 -- --sandbox workspace-write --ask-for-approval on-request
+```
+`herdr agent list` shows the pane ids. Tell the producer about the swap so it re-dispatches the unfinished task.
+
 ## 4. Record cost before closing panes
 - In each Claude pane: `/cost` (screenshot it)
-- In each Gemini pane: `/stats` (screenshot it)
+- Antigravity: run `agy usage` in a plain terminal **before** starting the team and again after; the drop in
+  weekly quota % is the team's Antigravity cost
 - Times come from the task-file Log lines and STATUS.md
 
 Then come back to the setup assistant to score team vs baseline.

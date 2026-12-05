@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sap Weaver">
+  <title>Sap Weaver</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- coiled vine tendrils -->
+    <path d="M24 55 C10 47, 9 23, 23 12 C31 6, 41 8, 45 16 C40 18, 35 18, 29 22 C23 27, 21 38, 26 45 C30 48, 36 47, 42 45 C43 47, 41 49, 38 50 C30 51, 22 48, 19 42 C18 47, 21 52, 25 54 Z" fill="#3E8C4B"/>
+    <path d="M39 55 C52 47, 55 26, 42 17 C40 18, 40 20, 41 21 C50 28, 48 44, 38 52 Z" fill="#3E8C4B"/>
+    <!-- upper leaves -->
+    <path d="M20 15 C14 8, 8 12, 13 18 Z" fill="#8BD468"/>
+    <path d="M44 16 C51 10, 56 15, 49 21 Z" fill="#8BD468"/>
+    <!-- glowing sap droplet cradled inside -->
+    <path d="M32 22 C37 29, 41 34, 41 39 A9 9 0 1 1 23 39 C23 34, 27 29, 32 22 Z" fill="#F2C96B"/>
+    <path d="M30 35 A4 4 0 0 0 28 42" fill="none" stroke="#8BD468" stroke-width="2"/>
+  </g>
+</svg>

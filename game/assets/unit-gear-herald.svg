@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gear Herald">
+  <title>Gear Herald</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- toothed cogwheel halo behind head -->
+    <polygon points="22,10 27,10 29,14 34,13 38,16 36,21 39,25 36,30 31,29 27,33 22,31 20,35 15,33 15,28 11,25 14,20 12,15 17,13 20,10" fill="#7D8A99"/>
+    <!-- octagonal herald torso -->
+    <polygon points="15,32 33,32 38,40 36,55 12,55 10,40" fill="#C98A2C"/>
+    <!-- flared brass horn pointing right -->
+    <polygon points="28,28 46,20 56,12 56,36 46,32 28,33" fill="#F2C96B"/>
+    <line x1="48" y1="18" x2="48" y2="33"/>
+    <!-- visor eye -->
+    <polygon points="17,39 29,39 27,44 19,44" fill="#181A1F"/>
+    <circle cx="24" cy="41.5" r="1.8" fill="#F2C96B" stroke="none"/>
+  </g>
+</svg>

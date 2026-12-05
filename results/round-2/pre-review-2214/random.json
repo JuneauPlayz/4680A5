@@ -1,0 +1,138 @@
+{
+  "bot": "random",
+  "seeds": "1-1000",
+  "attempts": 1,
+  "turnCap": 40,
+  "capKnown": true,
+  "runs": 1000,
+  "wins": 1,
+  "winRate": 0.1,
+  "losses": 999,
+  "crashes": 0,
+  "softlocks": 0,
+  "retryRuns": 0,
+  "retryCrashes": 0,
+  "retrySoftlocks": 0,
+  "badExamples": [],
+  "battles": 9096,
+  "cappedBattles": 0,
+  "cappedSeeds": [],
+  "floorReached": {
+    "1": 25,
+    "2": 124,
+    "3": 118,
+    "4": 96,
+    "5": 170,
+    "6": 108,
+    "7": 308,
+    "8": 31,
+    "9": 17,
+    "10": 3
+  },
+  "lossByEnemy": {
+    "thorn-patrol": 124,
+    "cinder-crew": 214,
+    "mire-stalkers": 278,
+    "iron-phalanx": 339,
+    "bramble-conclave": 17,
+    "ash-beetles": 25,
+    "furnace-sovereign": 2
+  },
+  "battlesLostByEnemy": {
+    "ash-beetles": 1053,
+    "thorn-patrol": 1049,
+    "cinder-crew": 981,
+    "mire-stalkers": 1028,
+    "iron-phalanx": 846,
+    "bramble-conclave": 37,
+    "furnace-sovereign": 5
+  },
+  "lossExampleSeeds": {
+    "thorn-patrol": [
+      1,
+      10,
+      11,
+      28,
+      36,
+      39,
+      71,
+      84,
+      97,
+      120
+    ],
+    "cinder-crew": [
+      2,
+      6,
+      8,
+      17,
+      24,
+      26,
+      31,
+      46,
+      52,
+      57
+    ],
+    "mire-stalkers": [
+      3,
+      5,
+      7,
+      12,
+      13,
+      14,
+      15,
+      21,
+      25,
+      38
+    ],
+    "iron-phalanx": [
+      4,
+      9,
+      16,
+      19,
+      20,
+      22,
+      27,
+      29,
+      30,
+      32
+    ],
+    "bramble-conclave": [
+      18,
+      83,
+      99,
+      158,
+      175,
+      432,
+      447,
+      479,
+      592,
+      613
+    ],
+    "ash-beetles": [
+      23,
+      54,
+      127,
+      147,
+      170,
+      190,
+      195,
+      210,
+      241,
+      317
+    ],
+    "furnace-sovereign": [
+      187,
+      334
+    ]
+  },
+  "unitShareInWins": {
+    "boiler-knight": 100,
+    "gear-herald": 100
+  },
+  "winnable": null,
+  "unwinnableSeeds": [],
+  "determinism": {
+    "checked": 100,
+    "mismatched": []
+  }
+}

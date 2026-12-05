@@ -1,0 +1,10 @@
+[WebServer] (Use `node --trace-deprecation ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › smoke.spec.js:10:1 › seed 1: load, buy, fight, reach result, no console errors (951ms)
+
+  1 passed (1.9s)
+  1 passed (1.4s)
+  1 passed (1.5s)
+  1 passed (1.4s)

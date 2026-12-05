@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lives">
+  <title>Lives</title>
+  <g stroke="#0E1014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- faceted ember heart -->
+    <path d="M32 54 L11 33 C6 26, 8 15, 18 12 C24 10, 29 14, 32 19 C35 14, 40 10, 46 12 C56 15, 58 26, 53 33 Z" fill="#D94E34"/>
+    <!-- crisp gleam highlight -->
+    <path d="M17 19 C14 21, 13 26, 16 30" fill="none" stroke="#F2C96B" stroke-width="2.5"/>
+  </g>
+</svg>
